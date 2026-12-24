@@ -5,8 +5,7 @@
   "texto_extraido": "~/workspace/grove-dicionario/completo.txt",
   "site_local": "~/workspace/grove-dicionario/site/",
   "repositorio": "GlauberLASantiago/grove",
-  "repositorio_criado": false,
-  "bloqueio": "create_repository retornou 403 'Resource not accessible by integration': a integração do GitHub não cria repositórios novos. Glauber precisa criar o repositório público 'grove' e selecioná-lo na instalação do app (https://github.com/apps/meta-muse-ai/installations/new), e habilitar Pages (Settings → Pages → branch main, pasta raiz).",
+  "repositorio_criado": true,
   "ultimo_verbete": {
     "numero": 1,
     "titulo": "A",
@@ -21,5 +20,6 @@
     "titulo": "AARON, Pietro"
   },
   "metodo_audio": "Ogg Opus mono 20 kbps embutido como data URI base64 na página + leitura do roteiro via Web Speech API; MP3 original guardado em ~/workspace/grove-dicionario/podcasts/",
-  "formato_pagina": "original em inglês + tradução completa + texto explicativo interativo + podcast; favicon sempre; créditos 'Elaborado por prof. Glauber Santiago - DAC/UFSCar'"
+  "formato_pagina": "original em inglês + tradução completa + texto explicativo interativo + podcast; favicon sempre; créditos 'Elaborado por prof. Glauber Santiago - DAC/UFSCar'",
+  "site_url": "https://glauberlasantiago.github.io/grove/"
 }
