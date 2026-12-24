@@ -7,17 +7,18 @@
   "repositorio": "GlauberLASantiago/grove",
   "repositorio_criado": true,
   "ultimo_verbete": {
-    "numero": 1,
-    "titulo": "A",
-    "slug": "a",
-    "pagina": "verbetes/a.html",
+    "numero": 2,
+    "titulo": "AARON, Pietro",
+    "slug": "aaron-pietro",
+    "pagina": "verbetes/aaron-pietro.html",
     "data": "2026-12-24",
-    "podcast_mp3": "~/workspace/grove-dicionario/podcasts/grove-a-nota-la.mp3",
-    "podcast_duracao_seg": 244
+    "nota": "teste antecipado pedido pelo Glauber em 24/12/2026 (como se já fosse amanhã)",
+    "podcast_mp3": "~/workspace/grove-dicionario/podcasts/grove-aaron-pietro.mp3",
+    "podcast_duracao_seg": 306
   },
   "proximo_verbete": {
-    "numero": 2,
-    "titulo": "AARON, Pietro"
+    "numero": 3,
+    "titulo": "ABACO, Evaristo Felice Dall'"
   },
   "metodo_audio": "Ogg Opus mono 20 kbps embutido como data URI base64 na página + leitura do roteiro via Web Speech API; MP3 original guardado em ~/workspace/grove-dicionario/podcasts/",
   "formato_pagina": "original em inglês + tradução completa + texto explicativo interativo + podcast; favicon sempre; créditos 'Elaborado por prof. Glauber Santiago - DAC/UFSCar'",
