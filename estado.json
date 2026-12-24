@@ -7,18 +7,18 @@
   "repositorio": "GlauberLASantiago/grove",
   "repositorio_criado": true,
   "ultimo_verbete": {
-    "numero": 2,
-    "titulo": "AARON, Pietro",
-    "slug": "aaron-pietro",
-    "pagina": "verbetes/aaron-pietro.html",
+    "numero": 3,
+    "titulo": "ABACO, Evaristo Felice Dall'",
+    "slug": "abaco-evaristo-felice-dall",
+    "pagina": "verbetes/abaco-evaristo-felice-dall.html",
     "data": "2026-12-24",
-    "nota": "teste antecipado pedido pelo Glauber em 24/12/2026 (como se já fosse amanhã)",
-    "podcast_mp3": "~/workspace/grove-dicionario/podcasts/grove-aaron-pietro.mp3",
-    "podcast_duracao_seg": 306
+    "nota": "teste antecipado pedido pelo Glauber em 24/12/2026 (mais um, para ver se publica automaticamente)",
+    "podcast_mp3": "~/workspace/grove-dicionario/podcasts/grove-abaco.mp3",
+    "podcast_duracao_seg": 336
   },
   "proximo_verbete": {
-    "numero": 3,
-    "titulo": "ABACO, Evaristo Felice Dall'"
+    "numero": 4,
+    "titulo": "A BATTUTA"
   },
   "metodo_audio": "Ogg Opus mono 20 kbps embutido como data URI base64 na página + leitura do roteiro via Web Speech API; MP3 original guardado em ~/workspace/grove-dicionario/podcasts/",
   "formato_pagina": "original em inglês + tradução completa + texto explicativo interativo + podcast; favicon sempre; créditos 'Elaborado por prof. Glauber Santiago - DAC/UFSCar'",
