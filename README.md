@@ -1,0 +1,34 @@
+# Dicionário Grove — verbete a verbete
+
+Site que publica, um por dia e na ordem do dicionário, os verbetes do
+*Grove's Dictionary of Music and Musicians* (vol. I, A–E, Macmillan, 1904,
+domínio público), a partir do PDF fornecido pelo prof. Glauber Santiago.
+
+Cada verbete tem página própria em `verbetes/<slug>.html` com:
+
+- texto original em inglês, transcrito fielmente (OCR corrigido);
+- tradução completa para o português;
+- texto explicativo próprio, com elementos interativos para explorar o conceito;
+- podcast curto em português comentando o verbete segundo o dicionário.
+
+O `index.html` lista os verbetes publicados, com busca simples.
+O `estado.json` registra o último verbete publicado e o próximo da fila,
+para a rotina diária continuar sem repetir nem pular verbetes
+(inclusive remissões curtas, que contam como o verbete do dia).
+
+## Áudio do podcast
+
+O conector de publicação só aceita arquivos de texto UTF-8, então o episódio
+é comprimido em Ogg Opus mono a 20 kbps (ffmpeg) e embutido na página do
+verbete como data URI base64, com botão de leitura do roteiro via Web Speech
+API como alternativa. O MP3 original de cada episódio fica guardado fora do
+repositório, na pasta do projeto.
+
+## Rotina diária
+
+Uma tarefa agendada diária (manhã, America/Sao_Paulo) lê o `estado.json`,
+produz o próximo verbete no mesmo formato, atualiza `index.html` e
+`estado.json` e publica no GitHub, sem pedir aprovação a cada dia —
+conforme pedido do Glauber em 24/12/2026.
+
+Elaborado por prof. Glauber Santiago - DAC/UFSCar

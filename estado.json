@@ -1,0 +1,25 @@
+{
+  "projeto": "Dicionário Grove — verbete a verbete",
+  "fonte": "Grove's Dictionary of Music and Musicians, vol. I (A–E), Macmillan, 1904",
+  "pdf": "~/workspace/user/files/Grove-s-Dictionary-of-Music-and-Musicians-Volume--A-E_1_75hp.pdf",
+  "texto_extraido": "~/workspace/grove-dicionario/completo.txt",
+  "site_local": "~/workspace/grove-dicionario/site/",
+  "repositorio": "GlauberLASantiago/grove",
+  "repositorio_criado": false,
+  "bloqueio": "create_repository retornou 403 'Resource not accessible by integration': a integração do GitHub não cria repositórios novos. Glauber precisa criar o repositório público 'grove' e selecioná-lo na instalação do app (https://github.com/apps/meta-muse-ai/installations/new), e habilitar Pages (Settings → Pages → branch main, pasta raiz).",
+  "ultimo_verbete": {
+    "numero": 1,
+    "titulo": "A",
+    "slug": "a",
+    "pagina": "verbetes/a.html",
+    "data": "2026-12-24",
+    "podcast_mp3": "~/workspace/grove-dicionario/podcasts/grove-a-nota-la.mp3",
+    "podcast_duracao_seg": 244
+  },
+  "proximo_verbete": {
+    "numero": 2,
+    "titulo": "AARON, Pietro"
+  },
+  "metodo_audio": "Ogg Opus mono 20 kbps embutido como data URI base64 na página + leitura do roteiro via Web Speech API; MP3 original guardado em ~/workspace/grove-dicionario/podcasts/",
+  "formato_pagina": "original em inglês + tradução completa + texto explicativo interativo + podcast; favicon sempre; créditos 'Elaborado por prof. Glauber Santiago - DAC/UFSCar'"
+}
