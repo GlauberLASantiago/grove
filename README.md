@@ -9,11 +9,14 @@ Cada verbete tem página própria em `verbetes/<slug>.html` com:
 - texto original em inglês, transcrito fielmente (OCR corrigido);
 - tradução completa para o português;
 - texto explicativo próprio, com elementos interativos para explorar o conceito;
-- exemplos sonoros/musicais apenas como links para vídeos reais do YouTube,
-  relacionados ao tema e verificados (título/canal conferidos) — nunca
-  exemplos de áudio criados/gerados na página;
+- quando houver referência importante ou útil, vídeo real do YouTube
+  relacionado ao tema e verificado (título/canal conferidos), incorporado
+  na página (miniatura clicável que toca sem sair da página) — vídeo não
+  é obrigatório em todo verbete; nunca exemplos musicais de áudio
+  criados/gerados na página (exceção: nota única/frequência de referência
+  sintetizada, como o Lá de 440 Hz do verbete nº 1);
 - podcast curto em português comentando o verbete segundo o dicionário,
-  o único áudio de cada página.
+  o único outro áudio de cada página.
 
 O `index.html` lista os verbetes publicados, com busca simples.
 O `estado.json` registra o último verbete publicado e o próximo da fila,
@@ -22,9 +25,13 @@ para a rotina diária continuar sem repetir nem pular verbetes
 
 ## Áudio do podcast
 
-Regra do Glauber (25/12/2026): não criar exemplos de áudio. O único áudio
-de cada página é o podcast; exemplos sonoros/musicais são links para vídeos
-reais do YouTube, verificados.
+Regra do Glauber (25/12/2026, refinada na madrugada): não criar exemplos
+musicais de áudio. Exceção: nota única/frequência de referência sintetizada
+(ex.: o Lá de 440 Hz e o slider de afinação do verbete nº 1). O único outro
+áudio de cada página é o podcast. Vídeo do YouTube não é obrigatório em
+todo verbete — só quando houver referência importante ou útil — e, quando
+houver, vai incorporado na página (miniatura clicável, toca sem sair da
+página), sempre verificado.
 
 O conector de publicação só aceita arquivos de texto UTF-8, então o episódio
 é comprimido em Ogg Opus mono a 20 kbps (ffmpeg) e embutido na página do

@@ -21,7 +21,7 @@
     "titulo": "A BATTUTA"
   },
   "metodo_audio": "Ogg Opus mono 20 kbps embutido como data URI base64 na página + leitura do roteiro via Web Speech API; MP3 original guardado em ~/workspace/grove-dicionario/podcasts/",
-  "formato_pagina": "original em inglês + tradução completa + texto explicativo interativo + podcast (único áudio da página); exemplos sonoros/musicais só como links verificados para vídeos reais do YouTube, nunca áudio criado/gerado (regra do Glauber, 25/12/2026); favicon sempre; créditos 'Elaborado por prof. Glauber Santiago - DAC/UFSCar'",
+  "formato_pagina": "original em inglês + tradução completa + texto explicativo interativo + podcast (único outro áudio da página); sem exemplos musicais de áudio criados — exceção: nota única/frequência de referência sintetizada (ex.: Lá 440 Hz); vídeo do YouTube não é obrigatório, só quando houver referência importante/útil, e então incorporado na página (embed com miniatura clicável), verificado; favicon sempre; créditos 'Elaborado por prof. Glauber Santiago - DAC/UFSCar'",
   "site_url": "https://glauberlasantiago.github.io/grove/",
-  "regra_exemplos": "Sem exemplos de áudio criados/gerados; único áudio da página = podcast; exemplos = links verificados para vídeos reais do YouTube relacionados ao tema (Glauber, 25/12/2026). Verbetes 1-3 refeitos nessa regra em 25/12/2026."
+  "regra_exemplos": "Sem exemplos musicais de áudio criados/gerados; exceção: nota única/frequência de referência sintetizada (Lá 440 Hz restaurado no verbete 1); único outro áudio = podcast; vídeo do YouTube não obrigatório em todo verbete, só referência importante/útil, incorporado (embed) e verificado (Glauber, 25/12/2026, refinamento da madrugada). Verbetes 1-3 ajustados nessa regra em 25/12/2026."
 }

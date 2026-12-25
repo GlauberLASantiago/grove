@@ -29,6 +29,12 @@ blockquote{border-left:3px solid var(--gold);margin:16px 0;padding:4px 18px;colo
 footer{text-align:center;color:var(--muted);padding:26px 16px;border-top:3px double var(--gold);font-size:.92rem}
 details{margin-top:12px}summary{cursor:pointer;color:var(--accent)}
 input[type=range]{width:100%}
+.yt{position:relative;aspect-ratio:16/9;background:#000;border-radius:10px;overflow:hidden;margin:10px 0}
+.yt img{width:100%;height:100%;object-fit:cover;display:block}
+.yt button{position:absolute;inset:0;width:100%;height:100%;background:transparent;border:0;cursor:pointer;padding:0}
+.yt .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:44px;border-radius:12px;background:rgba(180,0,0,.92);color:#fff;font-size:22px;display:flex;align-items:center;justify-content:center;pointer-events:none}
+.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.yt-open{font-size:.85rem}
 </style></head><body>
 <header class="top"><a href="../">← Dicionário Grove</a><span>verbete nº 3 · 24 de dezembro de 2026 (teste antecipado)</span></header>
 <main class="wrap">
@@ -44,10 +50,10 @@ input[type=range]{width:100%}
 <button class="btn alt" onclick="parada(3)">A restauração</button>
 <blockquote id="paradaTexto"></blockquote>
 <h3>Da camera ou da chiesa?</h3>
-<p>Dall'Abaco publicou sonatas dos dois tipos — e as duas se ouvem aqui em gravações reais do próprio compositor, no YouTube: a <i>da camera</i>, feita para o salão, com danças como a giga final; a <i>da chiesa</i>, feita para a igreja, mais solene, em movimentos de andamento contrastante.</p>
+<p>Dall'Abaco publicou sonatas dos dois tipos — e as duas se ouvem aqui, incorporadas na página, em gravações reais do próprio compositor — clique na miniatura e assista sem sair daqui: a <i>da camera</i>, feita para o salão, com danças como a giga final; a <i>da chiesa</i>, feita para a igreja, mais solene, em movimentos de andamento contrastante.</p>
 <div class="grid">
-<div class="mini"><b>Sonata da camera (salão) — op. 4</b><br><a href="https://www.youtube.com/watch?v=vw7FMQuD3PI" target="_blank" rel="noopener">▶ Evaristo Felice Dall'Abaco: Sonata in G Minor for Violin &amp; B.c Op.4 No.12 (1716)</a><br><span class="small">Les Accents — Thibault Noally, violino, no YouTube. Das <i>12 Sonate da Camera a violino e violoncello</i>, op. 4, que o verbete lista: Largo, Presto e spiccato, Passagaglio e Giga.</span></div>
-<div class="mini"><b>Sonata da chiesa (igreja) — op. 3</b><br><a href="https://www.youtube.com/watch?v=jhIhZgnP--Q" target="_blank" rel="noopener">▶ E. Dall’Abaco, Trio Sonata in B minor - Ensemble Interchange</a><br><span class="small">Ensemble Interchange, no YouTube. A sonata em Si menor, op. 3 nº 3, das <i>12 Sonate da Chiesa a tre</i> do verbete: Adagio, Allegro e spiccato, Largo e Allegro.</span></div>
+<div class="mini"><b>Sonata da camera (salão) — op. 4</b><br><span>Evaristo Felice Dall'Abaco: Sonata in G Minor for Violin &amp; B.c Op.4 No.12 (1716)</span><div class="yt" data-video="vw7FMQuD3PI" data-titulo="Evaristo Felice Dall&#x27;Abaco: Sonata in G Minor for Violin &amp; B.c Op.4 No.12 (1716)"><img src="https://i.ytimg.com/vi/vw7FMQuD3PI/hqdefault.jpg" alt="Miniatura do vídeo: Evaristo Felice Dall&#x27;Abaco: Sonata in G Minor for Violin &amp; B.c Op.4 No.12 (1716)" loading="lazy"><button type="button" onclick="tocarVideo(this.parentElement)" aria-label="Assistir aqui: Evaristo Felice Dall&#x27;Abaco: Sonata in G Minor for Violin &amp; B.c Op.4 No.12 (1716)"><span class="play" aria-hidden="true">▶</span></button></div><a class="yt-open" href="https://www.youtube.com/watch?v=vw7FMQuD3PI" target="_blank" rel="noopener">abrir no YouTube</a><br><span class="small">Les Accents — Thibault Noally, violino, no YouTube. Das <i>12 Sonate da Camera a violino e violoncello</i>, op. 4, que o verbete lista: Largo, Presto e spiccato, Passagaglio e Giga.</span></div>
+<div class="mini"><b>Sonata da chiesa (igreja) — op. 3</b><br><span>E. Dall’Abaco, Trio Sonata in B minor - Ensemble Interchange</span><div class="yt" data-video="jhIhZgnP--Q" data-titulo="E. Dall’Abaco, Trio Sonata in B minor - Ensemble Interchange"><img src="https://i.ytimg.com/vi/jhIhZgnP--Q/hqdefault.jpg" alt="Miniatura do vídeo: E. Dall’Abaco, Trio Sonata in B minor - Ensemble Interchange" loading="lazy"><button type="button" onclick="tocarVideo(this.parentElement)" aria-label="Assistir aqui: E. Dall’Abaco, Trio Sonata in B minor - Ensemble Interchange"><span class="play" aria-hidden="true">▶</span></button></div><a class="yt-open" href="https://www.youtube.com/watch?v=jhIhZgnP--Q" target="_blank" rel="noopener">abrir no YouTube</a><br><span class="small">Ensemble Interchange, no YouTube. A sonata em Si menor, op. 3 nº 3, das <i>12 Sonate da Chiesa a tre</i> do verbete: Adagio, Allegro e spiccato, Largo e Allegro.</span></div>
 </div>
 </section>
 
@@ -95,4 +101,8 @@ function mostrar(qual){
 function lerRoteiro(){speechSynthesis.cancel();
  const u=new SpeechSynthesisUtterance(document.getElementById('roteiro').textContent);
  u.lang='pt-BR';u.rate=.98;speechSynthesis.speak(u);}
+function tocarVideo(el){const id=el.dataset.video;const titulo=el.dataset.titulo||'Vídeo do YouTube';
+ const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';
+ f.title=titulo;f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+ f.allowFullscreen=true;el.replaceChildren(f);}
 </script></body></html>

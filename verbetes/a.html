@@ -29,6 +29,12 @@ blockquote{border-left:3px solid var(--gold);margin:16px 0;padding:4px 18px;colo
 footer{text-align:center;color:var(--muted);padding:26px 16px;border-top:3px double var(--gold);font-size:.92rem}
 details{margin-top:12px}summary{cursor:pointer;color:var(--accent)}
 input[type=range]{width:100%}
+.yt{position:relative;aspect-ratio:16/9;background:#000;border-radius:10px;overflow:hidden;margin:10px 0}
+.yt img{width:100%;height:100%;object-fit:cover;display:block}
+.yt button{position:absolute;inset:0;width:100%;height:100%;background:transparent;border:0;cursor:pointer;padding:0}
+.yt .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:44px;border-radius:12px;background:rgba(180,0,0,.92);color:#fff;font-size:22px;display:flex;align-items:center;justify-content:center;pointer-events:none}
+.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.yt-open{font-size:.85rem}
 </style></head><body>
 <header class="top"><a href="../">← Dicionário Grove</a><span>verbete nº 1 · 24 de dezembro de 2026</span></header>
 <main class="wrap">
@@ -38,15 +44,17 @@ input[type=range]{width:100%}
 <p>Uma única letra abre o dicionário — e é justamente a nota pela qual a orquestra inteira se afina.</p></section>
 
 <section class="card"><h2>O Lá na prática — para ver no YouTube</h2>
-<p>Antes de ler, veja e ouça o ritual de verdade: o oboé dá o Lá e a orquestra inteira se afina ao redor dele. Exemplos sonoros aqui são sempre vídeos reais, nunca sons gerados na página:</p>
+<p>Antes de ler, veja e ouça o ritual de verdade: o oboé dá o Lá e a orquestra inteira se afina ao redor dele. Os vídeos abaixo estão incorporados na página: clique na miniatura e assista sem sair daqui.</p>
 <div class="grid">
-<div class="mini"><b>Por que é o oboé quem afina a orquestra?</b><br><a href="https://www.youtube.com/watch?v=4m8by4VLyFw" target="_blank" rel="noopener">▶ Why Oboe is Used to Tune the Orchestra #9</a><br><span class="small">MaryAnnViolin, no YouTube — o timbre penetrante e a afinação estável do oboé, exatamente as razões práticas por trás do costume que o verbete registra.</span></div>
-<div class="mini"><b>A afinação da orquestra, em teoria e prática</b><br><a href="https://www.youtube.com/watch?v=krnL1EC5pHE" target="_blank" rel="noopener">▶ Orchestral Tuning: Theory and Practice</a><br><span class="small">PODIUM — Maestro Mattia Maria Giusti, no YouTube — terminologia, acústica, história e procedimento de afinação, do profissional ao amador.</span></div>
+<div class="mini"><b>Por que é o oboé quem afina a orquestra?</b><br><span>Why Oboe is Used to Tune the Orchestra #9</span><div class="yt" data-video="4m8by4VLyFw" data-titulo="Why Oboe is Used to Tune the Orchestra #9"><img src="https://i.ytimg.com/vi/4m8by4VLyFw/hqdefault.jpg" alt="Miniatura do vídeo: Why Oboe is Used to Tune the Orchestra #9" loading="lazy"><button type="button" onclick="tocarVideo(this.parentElement)" aria-label="Assistir aqui: Why Oboe is Used to Tune the Orchestra #9"><span class="play" aria-hidden="true">▶</span></button></div><a class="yt-open" href="https://www.youtube.com/watch?v=4m8by4VLyFw" target="_blank" rel="noopener">abrir no YouTube</a><br><span class="small">MaryAnnViolin, no YouTube — o timbre penetrante e a afinação estável do oboé, exatamente as razões práticas por trás do costume que o verbete registra.</span></div>
+<div class="mini"><b>A afinação da orquestra, em teoria e prática</b><br><span>Orchestral Tuning: Theory and Practice</span><div class="yt" data-video="krnL1EC5pHE" data-titulo="Orchestral Tuning: Theory and Practice"><img src="https://i.ytimg.com/vi/krnL1EC5pHE/hqdefault.jpg" alt="Miniatura do vídeo: Orchestral Tuning: Theory and Practice" loading="lazy"><button type="button" onclick="tocarVideo(this.parentElement)" aria-label="Assistir aqui: Orchestral Tuning: Theory and Practice"><span class="play" aria-hidden="true">▶</span></button></div><a class="yt-open" href="https://www.youtube.com/watch?v=krnL1EC5pHE" target="_blank" rel="noopener">abrir no YouTube</a><br><span class="small">PODIUM — Maestro Mattia Maria Giusti, no YouTube — terminologia, acústica, história e procedimento de afinação, do profissional ao amador.</span></div>
 </div>
 <h3>E se o Lá fosse outro?</h3>
-<p>A altura do Lá de referência variou ao longo da história e de país para país — o próprio verbete mostra franceses, alemães e ingleses discordando até sobre a nota do diapasão. Arraste e compare os valores:</p>
+<p>A altura do Lá de referência variou ao longo da história e de país para país — o próprio verbete mostra franceses, alemães e ingleses discordando até sobre a nota do diapasão. Arraste, compare os valores e ouça a nota única na frequência escolhida:</p>
 <input type="range" id="freq" min="415" max="466" value="440" step="1" aria-label="Frequência do Lá em hertz">
 <p><b id="freqLabel">440 Hz</b> <span class="small" id="freqNota">— o Lá de referência atual</span></p>
+<button class="btn" type="button" onclick="ouvirLa(440)">▶ Ouvir o Lá de 440 Hz</button><button class="btn alt" type="button" onclick="ouvirLa(+document.getElementById('freq').value)">▶ Ouvir neste Lá</button>
+<p class="small">É uma nota única sintetizada, só como referência de frequência — não é um exemplo musical criado.</p>
 </section>
 
 <section class="card"><h2>O verbete</h2>
@@ -100,4 +108,17 @@ function mostrar(qual){
 function lerRoteiro(){speechSynthesis.cancel();
  const u=new SpeechSynthesisUtterance(document.getElementById('roteiro').textContent);
  u.lang='pt-BR';u.rate=.98;speechSynthesis.speak(u);}
+let ctxLa=null,oscLa=null;
+function ouvirLa(f){const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
+ if(!ctxLa)ctxLa=new AC();if(ctxLa.state==='suspended')ctxLa.resume();
+ if(oscLa){try{oscLa.stop();}catch(e){}}
+ const t=ctxLa.currentTime;oscLa=ctxLa.createOscillator();const g=ctxLa.createGain();
+ oscLa.type='sine';oscLa.frequency.value=f;
+ g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(0.18,t+0.05);
+ g.gain.setValueAtTime(0.18,t+1.6);g.gain.exponentialRampToValueAtTime(0.0001,t+2.2);
+ oscLa.connect(g).connect(ctxLa.destination);oscLa.start(t);oscLa.stop(t+2.3);}
+function tocarVideo(el){const id=el.dataset.video;const titulo=el.dataset.titulo||'Vídeo do YouTube';
+ const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';
+ f.title=titulo;f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+ f.allowFullscreen=true;el.replaceChildren(f);}
 </script></body></html>

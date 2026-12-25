@@ -29,6 +29,12 @@ blockquote{border-left:3px solid var(--gold);margin:16px 0;padding:4px 18px;colo
 footer{text-align:center;color:var(--muted);padding:26px 16px;border-top:3px double var(--gold);font-size:.92rem}
 details{margin-top:12px}summary{cursor:pointer;color:var(--accent)}
 input[type=range]{width:100%}
+.yt{position:relative;aspect-ratio:16/9;background:#000;border-radius:10px;overflow:hidden;margin:10px 0}
+.yt img{width:100%;height:100%;object-fit:cover;display:block}
+.yt button{position:absolute;inset:0;width:100%;height:100%;background:transparent;border:0;cursor:pointer;padding:0}
+.yt .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:44px;border-radius:12px;background:rgba(180,0,0,.92);color:#fff;font-size:22px;display:flex;align-items:center;justify-content:center;pointer-events:none}
+.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.yt-open{font-size:.85rem}
 </style></head><body>
 <header class="top"><a href="../">← Dicionário Grove</a><span>verbete nº 2 · 24 de dezembro de 2026 (teste antecipado)</span></header>
 <main class="wrap">
@@ -44,8 +50,8 @@ input[type=range]{width:100%}
 <button class="btn alt" onclick="parada(3)">Rimini</button>
 <blockquote id="paradaTexto"></blockquote>
 <h3>E o contraponto, o que é?</h3>
-<p>É a arte de combinar melodias simultâneas, cada uma com vida própria — vozes que se imitam, se respondem e convivem sem se anular. Era essa convivência que Aaron estudava e ensinava. Para ouvir o contraponto renascentista de verdade, um exemplo real no YouTube:</p>
-<div class="mini"><b>Contraponto imitativo da época de Aaron</b><br><a href="https://www.youtube.com/watch?v=Cj3WNkzAIR8" target="_blank" rel="noopener">▶ Ave Maria, by Josquin Des Prez</a><br><span class="small">Quire Cleveland, regência de Ross W. Duffin, no YouTube. Não é obra de Aaron — ele ficou conhecido pelos tratados sobre a prática contrapontística —, mas é o som do mundo que ele teorizava: o motete de Josquin, contemporâneo seu, abre com imitação a duas vozes e floresce em imitação a quatro.</span></div>
+<p>É a arte de combinar melodias simultâneas, cada uma com vida própria — vozes que se imitam, se respondem e convivem sem se anular. Era essa convivência que Aaron estudava e ensinava. Para ouvir o contraponto renascentista de verdade, um exemplo real incorporado aqui — clique na miniatura e assista sem sair da página:</p>
+<div class="mini"><b>Contraponto imitativo da época de Aaron</b><br><span>Ave Maria, by Josquin Des Prez</span><div class="yt" data-video="Cj3WNkzAIR8" data-titulo="Ave Maria, by Josquin Des Prez"><img src="https://i.ytimg.com/vi/Cj3WNkzAIR8/hqdefault.jpg" alt="Miniatura do vídeo: Ave Maria, by Josquin Des Prez" loading="lazy"><button type="button" onclick="tocarVideo(this.parentElement)" aria-label="Assistir aqui: Ave Maria, by Josquin Des Prez"><span class="play" aria-hidden="true">▶</span></button></div><a class="yt-open" href="https://www.youtube.com/watch?v=Cj3WNkzAIR8" target="_blank" rel="noopener">abrir no YouTube</a><br><span class="small">Quire Cleveland, regência de Ross W. Duffin, no YouTube. Não é obra de Aaron — ele ficou conhecido pelos tratados sobre a prática contrapontística —, mas é o som do mundo que ele teorizava: o motete de Josquin, contemporâneo seu, abre com imitação a duas vozes e floresce em imitação a quatro.</span></div>
 </section>
 
 <section class="card"><h2>O verbete</h2>
@@ -92,4 +98,8 @@ function mostrar(qual){
 function lerRoteiro(){speechSynthesis.cancel();
  const u=new SpeechSynthesisUtterance(document.getElementById('roteiro').textContent);
  u.lang='pt-BR';u.rate=.98;speechSynthesis.speak(u);}
+function tocarVideo(el){const id=el.dataset.video;const titulo=el.dataset.titulo||'Vídeo do YouTube';
+ const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';
+ f.title=titulo;f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+ f.allowFullscreen=true;el.replaceChildren(f);}
 </script></body></html>
