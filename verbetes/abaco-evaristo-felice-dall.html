@@ -44,9 +44,11 @@ input[type=range]{width:100%}
 <button class="btn alt" onclick="parada(3)">A restauração</button>
 <blockquote id="paradaTexto"></blockquote>
 <h3>Da camera ou da chiesa?</h3>
-<p>Dall'Abaco publicou sonatas dos dois tipos. Ouça duas miniaturas geradas aqui na página, no espírito de cada uma: a <i>da camera</i>, dançante, feita para o salão; a <i>da chiesa</i>, solene, feita para a igreja.</p>
-<button class="btn" onclick="tocar('camera')">▶ Sonata da camera (salão)</button>
-<button class="btn alt" onclick="tocar('chiesa')">▶ Sonata da chiesa (igreja)</button>
+<p>Dall'Abaco publicou sonatas dos dois tipos — e as duas se ouvem aqui em gravações reais do próprio compositor, no YouTube: a <i>da camera</i>, feita para o salão, com danças como a giga final; a <i>da chiesa</i>, feita para a igreja, mais solene, em movimentos de andamento contrastante.</p>
+<div class="grid">
+<div class="mini"><b>Sonata da camera (salão) — op. 4</b><br><a href="https://www.youtube.com/watch?v=vw7FMQuD3PI" target="_blank" rel="noopener">▶ Evaristo Felice Dall'Abaco: Sonata in G Minor for Violin &amp; B.c Op.4 No.12 (1716)</a><br><span class="small">Les Accents — Thibault Noally, violino, no YouTube. Das <i>12 Sonate da Camera a violino e violoncello</i>, op. 4, que o verbete lista: Largo, Presto e spiccato, Passagaglio e Giga.</span></div>
+<div class="mini"><b>Sonata da chiesa (igreja) — op. 3</b><br><a href="https://www.youtube.com/watch?v=jhIhZgnP--Q" target="_blank" rel="noopener">▶ E. Dall’Abaco, Trio Sonata in B minor - Ensemble Interchange</a><br><span class="small">Ensemble Interchange, no YouTube. A sonata em Si menor, op. 3 nº 3, das <i>12 Sonate da Chiesa a tre</i> do verbete: Adagio, Allegro e spiccato, Largo e Allegro.</span></div>
+</div>
 </section>
 
 <section class="card"><h2>O verbete</h2>
@@ -85,27 +87,6 @@ const paradas=[
 '<b>A restauração, 1715.</b> Com o governo restaurado, Dall\'Abaco é nomeado Concert-meister. Morre em 12 de julho de 1742, no dia do aniversário de 67 anos.'];
 function parada(i){document.getElementById('paradaTexto').innerHTML=paradas[i];}
 parada(0);
-let ctx;
-function audioCtx(){ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();return ctx;}
-function nota(freq,quando,dur,tipo='triangle',vol=.15){
- const c=audioCtx(),o=c.createOscillator(),g=c.createGain(),f=c.createBiquadFilter();
- o.type=tipo;o.frequency.value=freq;f.type='lowpass';f.frequency.value=Math.min(3200,freq*6);
- g.gain.setValueAtTime(0,quando);g.gain.linearRampToValueAtTime(vol,quando+.04);
- g.gain.setValueAtTime(vol,quando+dur-.12);g.gain.linearRampToValueAtTime(0,quando+dur);
- o.connect(f).connect(g).connect(c.destination);o.start(quando);o.stop(quando+dur+.05);}
-function tocar(qual){const c=audioCtx(),t=c.currentTime+.05;
- if(qual==='camera'){
-  const mel=[659.25,783.99,659.25,587.33,523.25,587.33,659.25,783.99,880,783.99,659.25,587.33,523.25];
-  const baixo=[261.63,392,329.63,392,349.23,392,261.63];
-  mel.forEach((f,i)=>nota(f,t+i*.24,.3));
-  baixo.forEach((f,i)=>nota(f,t+i*.48,.5,'sine',.16));
- }else{
-  const mel=[392,440,493.88,440,392,349.23,392];
-  const baixo=[196,220,246.94,220,196,174.61,196];
-  mel.forEach((f,i)=>nota(f,t+i*.7,.85,'sine',.16));
-  baixo.forEach((f,i)=>nota(f,t+i*.7,.85,'sine',.18));
-  mel.forEach((f,i)=>nota(f*1.5,t+i*.7,.85,'triangle',.07));
- }}
 function mostrar(qual){
  document.getElementById('textoPt').hidden=qual!=='pt';
  document.getElementById('textoEn').hidden=qual!=='en';

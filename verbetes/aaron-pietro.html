@@ -44,10 +44,8 @@ input[type=range]{width:100%}
 <button class="btn alt" onclick="parada(3)">Rimini</button>
 <blockquote id="paradaTexto"></blockquote>
 <h3>E o contraponto, o que é?</h3>
-<p>É a arte de combinar melodias simultâneas, cada uma com vida própria. Ouça duas vozes: primeiro separadas, depois juntas — é essa convivência que Aaron estudava.</p>
-<button class="btn" onclick="voz(0)">▶ Voz de cima, sozinha</button>
-<button class="btn alt" onclick="voz(1)">▶ Voz de baixo, sozinha</button>
-<button class="btn alt" onclick="voz(2)">▶ As duas juntas: contraponto</button>
+<p>É a arte de combinar melodias simultâneas, cada uma com vida própria — vozes que se imitam, se respondem e convivem sem se anular. Era essa convivência que Aaron estudava e ensinava. Para ouvir o contraponto renascentista de verdade, um exemplo real no YouTube:</p>
+<div class="mini"><b>Contraponto imitativo da época de Aaron</b><br><a href="https://www.youtube.com/watch?v=Cj3WNkzAIR8" target="_blank" rel="noopener">▶ Ave Maria, by Josquin Des Prez</a><br><span class="small">Quire Cleveland, regência de Ross W. Duffin, no YouTube. Não é obra de Aaron — ele ficou conhecido pelos tratados sobre a prática contrapontística —, mas é o som do mundo que ele teorizava: o motete de Josquin, contemporâneo seu, abre com imitação a duas vozes e floresce em imitação a quatro.</span></div>
 </section>
 
 <section class="card"><h2>O verbete</h2>
@@ -86,19 +84,6 @@ const paradas=[
 '<b>Rimini.</b> Por volta de 1523, Aaron se torna cônego de Rimini. Morre antes de 1545 — a data exata, o dicionário não sabe.'];
 function parada(i){document.getElementById('paradaTexto').innerHTML=paradas[i];}
 parada(0);
-let ctx;
-function audioCtx(){ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();return ctx;}
-function nota(freq,quando,dur,tipo='triangle',vol=.15){
- const c=audioCtx(),o=c.createOscillator(),g=c.createGain(),f=c.createBiquadFilter();
- o.type=tipo;o.frequency.value=freq;f.type='lowpass';f.frequency.value=Math.min(3200,freq*6);
- g.gain.setValueAtTime(0,quando);g.gain.linearRampToValueAtTime(vol,quando+.05);
- g.gain.setValueAtTime(vol,quando+dur-.15);g.gain.linearRampToValueAtTime(0,quando+dur);
- o.connect(f).connect(g).connect(c.destination);o.start(quando);o.stop(quando+dur+.05);}
-const cima=[523.25,587.33,659.25,587.33,523.25,493.88,523.25];
-const baixo=[261.63,329.63,392.00,329.63,349.23,392.00,261.63];
-function voz(qual){const c=audioCtx(),t=c.currentTime+.05;
- cima.forEach((f,i)=>{if(qual!==1)nota(f,t+i*.55,.62);});
- baixo.forEach((f,i)=>{if(qual!==0)nota(f,t+i*.55,.62,'sine',.18);});}
 function mostrar(qual){
  document.getElementById('textoPt').hidden=qual!=='pt';
  document.getElementById('textoEn').hidden=qual!=='en';

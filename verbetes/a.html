@@ -37,16 +37,16 @@ input[type=range]{width:100%}
 <h1>A — a nota Lá</h1>
 <p>Uma única letra abre o dicionário — e é justamente a nota pela qual a orquestra inteira se afina.</p></section>
 
-<section class="card"><h2>Ouça o Lá</h2>
-<p>Antes de ler, ouça. Este é o som que o oboé dá à orquestra, aqui sintetizado no navegador (Web Audio API), no Lá de referência de 440 Hz:</p>
-<button class="btn" onclick="tocarLa(440)">▶ Lá do oboé (440 Hz)</button>
-<button class="btn alt" onclick="tocarTriade()">▶ Tríade de Ré menor (o costume da música de câmara)</button>
-<p class="small">Na tríade, repare: o Lá é a nota mais aguda do acorde — Ré, Fá, Lá — exatamente como o verbete descreve o gesto do pianista.</p>
+<section class="card"><h2>O Lá na prática — para ver no YouTube</h2>
+<p>Antes de ler, veja e ouça o ritual de verdade: o oboé dá o Lá e a orquestra inteira se afina ao redor dele. Exemplos sonoros aqui são sempre vídeos reais, nunca sons gerados na página:</p>
+<div class="grid">
+<div class="mini"><b>Por que é o oboé quem afina a orquestra?</b><br><a href="https://www.youtube.com/watch?v=4m8by4VLyFw" target="_blank" rel="noopener">▶ Why Oboe is Used to Tune the Orchestra #9</a><br><span class="small">MaryAnnViolin, no YouTube — o timbre penetrante e a afinação estável do oboé, exatamente as razões práticas por trás do costume que o verbete registra.</span></div>
+<div class="mini"><b>A afinação da orquestra, em teoria e prática</b><br><a href="https://www.youtube.com/watch?v=krnL1EC5pHE" target="_blank" rel="noopener">▶ Orchestral Tuning: Theory and Practice</a><br><span class="small">PODIUM — Maestro Mattia Maria Giusti, no YouTube — terminologia, acústica, história e procedimento de afinação, do profissional ao amador.</span></div>
+</div>
 <h3>E se o Lá fosse outro?</h3>
-<p>A altura do Lá de referência variou ao longo da história e de país para país — o próprio verbete mostra franceses, alemães e ingleses discordando até sobre a nota do diapasão. Arraste e ouça a diferença:</p>
+<p>A altura do Lá de referência variou ao longo da história e de país para país — o próprio verbete mostra franceses, alemães e ingleses discordando até sobre a nota do diapasão. Arraste e compare os valores:</p>
 <input type="range" id="freq" min="415" max="466" value="440" step="1" aria-label="Frequência do Lá em hertz">
 <p><b id="freqLabel">440 Hz</b> <span class="small" id="freqNota">— o Lá de referência atual</span></p>
-<button class="btn" onclick="tocarLa(+document.getElementById('freq').value)">▶ Ouvir neste Lá</button>
 </section>
 
 <section class="card"><h2>O verbete</h2>
@@ -66,10 +66,10 @@ input[type=range]{width:100%}
 <p><b>O som de antes da música.</b> O Lá do oboé não é um capricho: o oboé tem um timbre penetrante, que atravessa a massa sonora, e sua afinação é relativamente estável — difícil de “entortar” na hora. Por isso ele virou a referência. Na música de câmara, sem oboé, o pianista oferece a tríade de Ré menor com o Lá no topo: a referência vem vestida de acorde, mais gentil ao ouvido e já dentro de uma harmonia.</p>
 <p><b>Diapasões com sotaque.</b> Franceses e alemães afinavam o diapasão em Lá; os ingleses, em geral, em Dó. Ou seja: nem o objeto feito para padronizar escapava do costume nacional. A padronização internacional do Lá em 440 Hz só se consolidaria no século XX, décadas depois desta edição.</p>
 <div class="grid">
-<div class="mini"><b>Violino</b><br>2ª corda em Lá<br><button class="btn alt" onclick="tocarLa(440)">▶ 440 Hz</button></div>
-<div class="mini"><b>Viola</b><br>1ª corda em Lá<br><button class="btn alt" onclick="tocarLa(440)">▶ 440 Hz</button></div>
-<div class="mini"><b>Violoncelo</b><br>1ª corda em Lá<br><button class="btn alt" onclick="tocarLa(220)">▶ 220 Hz</button></div>
-<div class="mini"><b>Contrabaixo</b><br>geralmente a 3ª corda<br><button class="btn alt" onclick="tocarLa(55)">▶ 55 Hz</button></div>
+<div class="mini"><b>Violino</b><br>2ª corda em Lá<br><span class="small">440 Hz</span></div>
+<div class="mini"><b>Viola</b><br>1ª corda em Lá<br><span class="small">440 Hz</span></div>
+<div class="mini"><b>Violoncelo</b><br>1ª corda em Lá<br><span class="small">220 Hz</span></div>
+<div class="mini"><b>Contrabaixo</b><br>geralmente a 3ª corda<br><span class="small">55 Hz</span></div>
 </div>
 <p class="small">A mesma nota, em oitavas diferentes, costura a família das cordas: é a corda de referência comum a todos — e uma das razões práticas de o Lá ser a nota da afinação.</p>
 <p><b>Um clarinete “em Lá”.</b> O verbete termina lembrando que um dos clarinetes da orquestra é afinado em Lá: é um instrumento transpositor, que soa um tom e meio abaixo da nota escrita. Quem escreve arranjo conhece bem essa ginástica — e o Grove a registra em uma frase seca, como quem diz: isto, todo músico sabe.</p>
@@ -89,16 +89,6 @@ input[type=range]{width:100%}
 </main>
 <footer>Elaborado por prof. Glauber Santiago - DAC/UFSCar<br><span class="small">Fonte do verbete: Grove's Dictionary of Music and Musicians, vol. I, Macmillan, 1904 (domínio público).</span></footer>
 <script>
-let ctx;
-function audio(){ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();return ctx;}
-function nota(freq,quando,dur,tipo='sawtooth',vol=.12){
- const c=audio(),o=c.createOscillator(),g=c.createGain(),f=c.createBiquadFilter();
- o.type=tipo;o.frequency.value=freq;f.type='lowpass';f.frequency.value=Math.min(3200,freq*6);
- g.gain.setValueAtTime(0,quando);g.gain.linearRampToValueAtTime(vol,quando+.06);
- g.gain.setValueAtTime(vol,quando+dur-.25);g.gain.linearRampToValueAtTime(0,quando+dur);
- o.connect(f).connect(g).connect(c.destination);o.start(quando);o.stop(quando+dur+.05);}
-function tocarLa(freq){const c=audio();nota(freq,c.currentTime+.02,2.2);}
-function tocarTriade(){const c=audio(),t=c.currentTime+.02;[293.66,349.23,440].forEach(f=>nota(f,t,2.6,'triangle',.16));}
 const freq=document.getElementById('freq'),fl=document.getElementById('freqLabel'),fn=document.getElementById('freqNota');
 freq.addEventListener('input',()=>{const v=+freq.value;fl.textContent=v+' Hz';
  fn.textContent=v===440?'— o Lá de referência atual':v<435?'— mais grave, como em afinações históricas':v>445?'— mais agudo, como em orquestras que “puxam” a afinação':'— perto do Lá atual';});

@@ -9,7 +9,11 @@ Cada verbete tem página própria em `verbetes/<slug>.html` com:
 - texto original em inglês, transcrito fielmente (OCR corrigido);
 - tradução completa para o português;
 - texto explicativo próprio, com elementos interativos para explorar o conceito;
-- podcast curto em português comentando o verbete segundo o dicionário.
+- exemplos sonoros/musicais apenas como links para vídeos reais do YouTube,
+  relacionados ao tema e verificados (título/canal conferidos) — nunca
+  exemplos de áudio criados/gerados na página;
+- podcast curto em português comentando o verbete segundo o dicionário,
+  o único áudio de cada página.
 
 O `index.html` lista os verbetes publicados, com busca simples.
 O `estado.json` registra o último verbete publicado e o próximo da fila,
@@ -17,6 +21,10 @@ para a rotina diária continuar sem repetir nem pular verbetes
 (inclusive remissões curtas, que contam como o verbete do dia).
 
 ## Áudio do podcast
+
+Regra do Glauber (25/12/2026): não criar exemplos de áudio. O único áudio
+de cada página é o podcast; exemplos sonoros/musicais são links para vídeos
+reais do YouTube, verificados.
 
 O conector de publicação só aceita arquivos de texto UTF-8, então o episódio
 é comprimido em Ogg Opus mono a 20 kbps (ffmpeg) e embutido na página do
