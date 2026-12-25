@@ -7,18 +7,18 @@
   "repositorio": "GlauberLASantiago/grove",
   "repositorio_criado": true,
   "ultimo_verbete": {
-    "numero": 3,
-    "titulo": "ABACO, Evaristo Felice Dall'",
-    "slug": "abaco-evaristo-felice-dall",
-    "pagina": "verbetes/abaco-evaristo-felice-dall.html",
-    "data": "2026-12-24",
-    "nota": "teste antecipado pedido pelo Glauber em 24/12/2026 (mais um, para ver se publica automaticamente)",
-    "podcast_mp3": "~/workspace/grove-dicionario/podcasts/grove-abaco.mp3",
-    "podcast_duracao_seg": 336
+    "numero": 4,
+    "titulo": "A BATTUTA",
+    "slug": "a-battuta",
+    "pagina": "verbetes/a-battuta.html",
+    "data": "2026-12-25",
+    "nota": "remissão curta ('See Battuta'); página explica o conceito a partir do verbete BATTUTA do próprio dicionário, sem antecipar o verbete da letra B",
+    "podcast_mp3": "~/workspace/grove-dicionario/podcasts/grove-a-battuta.mp3",
+    "podcast_duracao_seg": 348
   },
   "proximo_verbete": {
-    "numero": 4,
-    "titulo": "A BATTUTA"
+    "numero": 5,
+    "titulo": "ABBATINI, Antonio Maria"
   },
   "metodo_audio": "Ogg Opus mono 20 kbps embutido como data URI base64 na página + leitura do roteiro via Web Speech API; MP3 original guardado em ~/workspace/grove-dicionario/podcasts/",
   "formato_pagina": "original em inglês + tradução completa + texto explicativo interativo + podcast (único outro áudio da página); sem exemplos musicais de áudio criados — exceção: nota única/frequência de referência sintetizada (ex.: Lá 440 Hz); vídeo do YouTube não é obrigatório, só quando houver referência importante/útil, e então incorporado na página (embed com miniatura clicável), verificado; favicon sempre; créditos 'Elaborado por prof. Glauber Santiago - DAC/UFSCar'",
