@@ -7,18 +7,18 @@
   "repositorio": "GlauberLASantiago/grove",
   "repositorio_criado": true,
   "ultimo_verbete": {
-    "numero": 18,
-    "titulo": "ABT, Franz",
-    "slug": "abt-franz",
-    "pagina": "verbetes/abt-franz.html",
+    "numero": 19,
+    "titulo": "ABU HASSAN",
+    "slug": "abu-hassan",
+    "pagina": "verbetes/abu-hassan.html",
     "data": "2026-12-26",
-    "nota": "Transcrição conferida no PDF; vídeo da canção das andorinhas verificado no YouTube (ODNeri6vaSM, canal Wagner Jahr). Publicado antecipado em 26/12/2026 a pedido do Glauber (lote de 15 verbetes, um de cada vez).",
-    "podcast_mp3": "~/workspace/grove-dicionario/podcasts/grove-abt.mp3",
-    "podcast_duracao_seg": 228
+    "nota": "Transcrição conferida no PDF; vídeo da abertura verificado no YouTube (K7DbFEzHg8c, canal London Symphony Orchestra - Topic). Publicado antecipado em 26/12/2026 a pedido do Glauber (lote de 15 verbetes, um de cada vez).",
+    "podcast_mp3": "~/workspace/grove-dicionario/podcasts/grove-abu-hassan.mp3",
+    "podcast_duracao_seg": 234
   },
   "proximo_verbete": {
-    "numero": 19,
-    "titulo": "ABU HASSAN"
+    "numero": 20,
+    "titulo": "ABYNGDON, Henry"
   },
   "metodo_audio": "Ogg Opus mono 20 kbps embutido como data URI base64 na página + leitura do roteiro via Web Speech API; MP3 original guardado em ~/workspace/grove-dicionario/podcasts/",
   "formato_pagina": "original em inglês + tradução completa + texto explicativo interativo + podcast (único outro áudio da página); sem exemplos musicais de áudio criados — exceção: nota única/frequência de referência sintetizada (ex.: Lá 440 Hz); vídeo do YouTube não é obrigatório, só quando houver referência importante/útil, e então incorporado na página (embed com miniatura clicável), verificado; favicon sempre; créditos 'Elaborado por prof. Glauber Santiago - DAC/UFSCar'",
