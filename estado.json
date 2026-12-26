@@ -7,18 +7,18 @@
   "repositorio": "GlauberLASantiago/grove",
   "repositorio_criado": true,
   "ultimo_verbete": {
-    "numero": 12,
-    "titulo": "ABEL, Leopold August",
-    "slug": "abel-leopold-august",
-    "pagina": "verbetes/abel-leopold-august.html",
+    "numero": 13,
+    "titulo": "ABELL, John",
+    "slug": "abell-john",
+    "pagina": "verbetes/abell-john.html",
     "data": "2026-12-26",
     "nota": "Transcrição conferida no PDF. Publicado antecipado em 26/12/2026 a pedido do Glauber (lote de 15 verbetes, um de cada vez).",
-    "podcast_mp3": "~/workspace/grove-dicionario/podcasts/grove-abel-leopold.mp3",
-    "podcast_duracao_seg": 254
+    "podcast_mp3": "~/workspace/grove-dicionario/podcasts/grove-abell.mp3",
+    "podcast_duracao_seg": 290
   },
   "proximo_verbete": {
-    "numero": 13,
-    "titulo": "ABELL, John"
+    "numero": 14,
+    "titulo": "ABERT, Johann Joseph"
   },
   "metodo_audio": "Ogg Opus mono 20 kbps embutido como data URI base64 na página + leitura do roteiro via Web Speech API; MP3 original guardado em ~/workspace/grove-dicionario/podcasts/",
   "formato_pagina": "original em inglês + tradução completa + texto explicativo interativo + podcast (único outro áudio da página); sem exemplos musicais de áudio criados — exceção: nota única/frequência de referência sintetizada (ex.: Lá 440 Hz); vídeo do YouTube não é obrigatório, só quando houver referência importante/útil, e então incorporado na página (embed com miniatura clicável), verificado; favicon sempre; créditos 'Elaborado por prof. Glauber Santiago - DAC/UFSCar'",
