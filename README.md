@@ -11,8 +11,9 @@ Cada verbete tem página própria em `verbetes/<slug>.html` com:
 - texto explicativo próprio, com elementos interativos para explorar o conceito;
 - quando houver referência importante ou útil, vídeo real do YouTube
   relacionado ao tema e verificado (título/canal conferidos), incorporado
-  na página (miniatura clicável que toca sem sair da página) — vídeo não
-  é obrigatório em todo verbete; nunca exemplos musicais de áudio
+  na página (miniatura clicável que toca sem sair da página) — procurar
+  ativamente em todo verbete; só fica de fora quando realmente não houver
+  nada útil/verificável; nunca exemplos musicais de áudio
   criados/gerados na página (exceção: nota única/frequência de referência
   sintetizada, como o Lá de 440 Hz do verbete nº 1);
 - podcast curto em português comentando o verbete segundo o dicionário,
@@ -28,10 +29,13 @@ para a rotina diária continuar sem repetir nem pular verbetes
 Regra do Glauber (25/12/2026, refinada na madrugada): não criar exemplos
 musicais de áudio. Exceção: nota única/frequência de referência sintetizada
 (ex.: o Lá de 440 Hz e o slider de afinação do verbete nº 1). O único outro
-áudio de cada página é o podcast. Vídeo do YouTube não é obrigatório em
-todo verbete — só quando houver referência importante ou útil — e, quando
-houver, vai incorporado na página (miniatura clicável, toca sem sair da
-página), sempre verificado.
+áudio de cada página é o podcast. Vídeo do YouTube: procurar ativamente
+em todo verbete (obra da própria pessoa ou referência bem relacionada),
+sem conservadorismo; só fica de fora quando realmente não houver nada
+útil/verificável. Quando houver, vai incorporado na página (miniatura
+clicável, toca sem sair da página), sempre verificado. (Reforço do
+Glauber em 26/12/2026, após sentir falta de vídeos no lote dos verbetes
+6–20; os 12 que estavam sem vídeo foram revisados e ganharam vídeo.)
 
 O conector de publicação só aceita arquivos de texto UTF-8, então o episódio
 é comprimido em Ogg Opus mono a 20 kbps (ffmpeg) e embutido na página do
