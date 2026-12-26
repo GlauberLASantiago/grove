@@ -7,18 +7,18 @@
   "repositorio": "GlauberLASantiago/grove",
   "repositorio_criado": true,
   "ultimo_verbete": {
-    "numero": 4,
-    "titulo": "A BATTUTA",
-    "slug": "a-battuta",
-    "pagina": "verbetes/a-battuta.html",
-    "data": "2026-12-25",
-    "nota": "remissão curta ('See Battuta'); página explica o conceito a partir do verbete BATTUTA do próprio dicionário, sem antecipar o verbete da letra B",
-    "podcast_mp3": "~/workspace/grove-dicionario/podcasts/grove-a-battuta.mp3",
-    "podcast_duracao_seg": 348
+    "numero": 5,
+    "titulo": "ABBATINI, Antonio Maria",
+    "slug": "abbatini-antonio-maria",
+    "pagina": "verbetes/abbatini-antonio-maria.html",
+    "data": "2026-12-26",
+    "nota": "transcrição conferida na página do PDF (p. 14 do arquivo); vídeo Sanctus a 16 (1627) verificado no YouTube (R-wrjNbxWmI, canal Guido Menestrina)",
+    "podcast_mp3": "~/workspace/grove-dicionario/podcasts/grove-abbatini.mp3",
+    "podcast_duracao_seg": 383
   },
   "proximo_verbete": {
-    "numero": 5,
-    "titulo": "ABBATINI, Antonio Maria"
+    "numero": 6,
+    "titulo": "ABBÉ, Philippe Pierre de St. Sevin e Pierre de St. Sevin"
   },
   "metodo_audio": "Ogg Opus mono 20 kbps embutido como data URI base64 na página + leitura do roteiro via Web Speech API; MP3 original guardado em ~/workspace/grove-dicionario/podcasts/",
   "formato_pagina": "original em inglês + tradução completa + texto explicativo interativo + podcast (único outro áudio da página); sem exemplos musicais de áudio criados — exceção: nota única/frequência de referência sintetizada (ex.: Lá 440 Hz); vídeo do YouTube não é obrigatório, só quando houver referência importante/útil, e então incorporado na página (embed com miniatura clicável), verificado; favicon sempre; créditos 'Elaborado por prof. Glauber Santiago - DAC/UFSCar'",
