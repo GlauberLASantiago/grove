@@ -58,6 +58,19 @@ input[type=range]{width:100%}
 <meta name="twitter:title" content="ABRAMS, The Misses Harriet, Theodosia e Eliza · Dicionário Grove">
 <meta name="twitter:description" content="Décimo sexto verbete do Dicionário Grove (1904): as irmãs Abrams, cantoras em Londres. Original, tradução, exploração interativa e podcast.">
 <meta name="twitter:image" content="https://glauberlasantiago.github.io/grove/capa.jpg">
+<style id="tema-noturno-css">
+:root[data-theme="dark"]{--bg:#171310;--paper:#221b15;--ink:#f0e6d2;--muted:#b8a88f;--gold:#d9a441;--gold2:#e8c87a;--line:#3d3226;--accent:#e08a7a;color-scheme:dark}
+:root[data-theme="dark"] header.top{background:#100c09}
+:root[data-theme="dark"] blockquote,:root[data-theme="dark"] .mini{background:#2a2119;color:var(--ink)}
+:root[data-theme="dark"] .verbete-link:hover{background:#2a2119}
+:root[data-theme="dark"] input[type=search]{background:var(--paper);color:var(--ink)}
+:root[data-theme="dark"] .btn{background:#3a2c1e;color:#f3e9d2}
+:root[data-theme="dark"] .btn.alt{background:transparent;color:var(--ink)}
+:root[data-theme="dark"] .btn[aria-pressed="true"]{background:var(--accent);color:#231a12}
+#btnTema{font-family:Helvetica,Arial,sans-serif;background:transparent;color:var(--gold2);border:1px solid var(--gold);border-radius:999px;padding:6px 14px;cursor:pointer;font-size:.85rem}
+#btnTema:hover{background:rgba(232,200,122,.15)}
+</style>
+<script>(function(){try{var t=localStorage.getItem('grove-tema');if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)t='dark';if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
 </head><body>
 <header class="top"><a href="../">← Dicionário Grove</a><span>verbete nº 16 · 26 de dezembro de 2026</span></header>
 <main class="wrap">
@@ -123,4 +136,5 @@ function tocarVideo(el){const id=el.dataset.video;const titulo=el.dataset.titulo
  const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';
  f.title=titulo;f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
  f.allowFullscreen=true;el.replaceChildren(f);}
-</script></body></html>
+</script><script>(function(){var h=document.querySelector('header.top');if(!h)return;var b=document.createElement('button');b.id='btnTema';b.type='button';function rotulo(){b.textContent=document.documentElement.getAttribute('data-theme')==='dark'?'☀️ Tema claro':'🌙 Tema noturno';b.setAttribute('aria-label',b.textContent);}rotulo();b.onclick=function(){var escuro=document.documentElement.getAttribute('data-theme')==='dark';if(escuro){document.documentElement.removeAttribute('data-theme');try{localStorage.setItem('grove-tema','light');}catch(e){}}else{document.documentElement.setAttribute('data-theme','dark');try{localStorage.setItem('grove-tema','dark');}catch(e){}}rotulo();};h.appendChild(b);})();</script>
+</body></html>
