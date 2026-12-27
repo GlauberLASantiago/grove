@@ -7,18 +7,18 @@
   "repositorio": "GlauberLASantiago/grove",
   "repositorio_criado": true,
   "ultimo_verbete": {
-    "numero": 24,
-    "titulo": "ACADEMY OF ANCIENT MUSIC",
-    "slug": "academy-of-ancient-music",
-    "pagina": "verbetes/academy-of-ancient-music.html",
+    "numero": 25,
+    "titulo": "ACADEMY, ROYAL, OF MUSIC",
+    "slug": "academy-royal-of-music",
+    "pagina": "verbetes/academy-royal-of-music.html",
     "data": "2026-12-27",
-    "nota": "Transcrição extraída do OCR intercalado de completo.txt (linhas 1338–1385 e topo da coluna direita da p. 12, linhas 1301–1303), separando este verbete do verbete vizinho da coluna direita. Vídeo de Pepusch verificado no YouTube via oEmbed (l0CxRmm79Cg, canal E.V). Publicado antecipado em 27/12/2026 a pedido do Glauber (mais 5 verbetes, um de cada vez).",
-    "podcast_mp3": "~/workspace/grove-dicionario/podcasts/grove-academy-ancient.mp3",
-    "podcast_duracao_seg": 310
+    "nota": "Remissão de uma linha conferida em completo.txt (~linha 1367). Vídeo verificado via oEmbed (EwrPfBadoZ8, canal Royal Academy of Music): mostra a instituição atual, sem antecipar o verbete de destino. Publicado antecipado em 27/12/2026 a pedido do Glauber (mais 5 verbetes, um de cada vez).",
+    "podcast_mp3": "~/workspace/grove-dicionario/podcasts/grove-academy-royal.mp3",
+    "podcast_duracao_seg": 290
   },
   "proximo_verbete": {
-    "numero": 25,
-    "titulo": "ACADEMY, ROYAL, OF MUSIC"
+    "numero": 26,
+    "titulo": "A CAPPELLA"
   },
   "metodo_audio": "Ogg Opus mono 20 kbps embutido como data URI base64 na página + leitura do roteiro via Web Speech API; MP3 original guardado em ~/workspace/grove-dicionario/podcasts/",
   "formato_pagina": "original em inglês + tradução completa + texto explicativo interativo + podcast (único outro áudio da página); sem exemplos musicais de áudio criados — exceção: nota única/frequência de referência sintetizada (ex.: Lá 440 Hz); vídeo do YouTube: procurar ativamente em todo verbete (obra da própria pessoa ou referência bem relacionada), incorporado na página (embed com miniatura clicável) e verificado; só fica de fora quando realmente não houver nada útil/verificável; favicon sempre; créditos 'Elaborado por prof. Glauber Santiago - DAC/UFSCar'",
