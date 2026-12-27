@@ -7,18 +7,18 @@
   "repositorio": "GlauberLASantiago/grove",
   "repositorio_criado": true,
   "ultimo_verbete": {
-    "numero": 26,
-    "titulo": "A CAPPELLA",
-    "slug": "a-cappella",
-    "pagina": "verbetes/a-cappella.html",
+    "numero": 27,
+    "titulo": "A CAPRICCIO",
+    "slug": "a-capriccio",
+    "pagina": "verbetes/a-capriccio.html",
     "data": "2026-12-27",
-    "nota": "Verbete curto de termo, três sentidos, conferido em completo.txt (~linha 1369, colunas misturadas). Vídeo verificado via oEmbed (_JJnyOaqNx8, canal Collegium Vocale Seoul): Palestrina, Sicut cervus, exemplo do primeiro sentido. Publicado na rotina diária de 27/12/2026.",
-    "podcast_mp3": "~/workspace/grove-dicionario/podcasts/grove-a-cappella.mp3",
-    "podcast_duracao_seg": 272
+    "nota": "Verbete curto de termo (duas linhas), conferido em completo.txt (~linha 1381, colunas misturadas). Vídeo verificado via oEmbed (PVRqviBp52s, canal Misuzu Tanaka): Beethoven, Rondo a capriccio Op. 129, com ressalva de que a capriccio ali é parte do título da obra. Publicado em lote antecipado a pedido do Glauber (mais 5, nº 27–31), um de cada vez.",
+    "podcast_mp3": "~/workspace/grove-dicionario/podcasts/grove-a-capriccio.mp3",
+    "podcast_duracao_seg": 370
   },
   "proximo_verbete": {
-    "numero": 27,
-    "titulo": "A CAPRICCIO"
+    "numero": 28,
+    "titulo": "ACCADEMIA"
   },
   "metodo_audio": "Ogg Opus mono 20 kbps embutido como data URI base64 na página + leitura do roteiro via Web Speech API; MP3 original guardado em ~/workspace/grove-dicionario/podcasts/",
   "formato_pagina": "original em inglês + tradução completa + texto explicativo interativo + podcast (único outro áudio da página); sem exemplos musicais de áudio criados — exceção: nota única/frequência de referência sintetizada (ex.: Lá 440 Hz); vídeo do YouTube: procurar ativamente em todo verbete (obra da própria pessoa ou referência bem relacionada), incorporado na página (embed com miniatura clicável) e verificado; só fica de fora quando realmente não houver nada útil/verificável; favicon sempre; créditos 'Elaborado por prof. Glauber Santiago - DAC/UFSCar'",
