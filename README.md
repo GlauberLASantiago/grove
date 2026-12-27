@@ -53,3 +53,5 @@ conforme pedido do Glauber em 24/12/2026.
 Elaborado por prof. Glauber Santiago - DAC/UFSCar
 
 - Capa de compartilhamento: `capa.jpg` (1200×630) na raiz; toda página nova leva metadados Open Graph/Twitter apontando para https://glauberlasantiago.github.io/grove/capa.jpg (og:title = título da página, og:description = descrição, og:url = URL da página).
+
+- Tema noturno: botão 🌙/☀️ no cabeçalho de toda página (índice e verbetes), respeita prefers-color-scheme na primeira visita e guarda a escolha em localStorage (grove-tema); páginas novas devem incluir o mesmo CSS/JS de tema.
