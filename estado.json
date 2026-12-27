@@ -7,18 +7,18 @@
   "repositorio": "GlauberLASantiago/grove",
   "repositorio_criado": true,
   "ultimo_verbete": {
-    "numero": 28,
-    "titulo": "ACCADEMIA",
-    "slug": "accademia",
-    "pagina": "verbetes/accademia.html",
+    "numero": 29,
+    "titulo": "ACCELERANDO",
+    "slug": "accelerando",
+    "pagina": "verbetes/accelerando.html",
     "data": "2026-12-27",
-    "nota": "Verbete longo (páginas 13–14) transcrito integralmente de completo.txt (colunas recompostas, OCR corrigido, conferência na mesma edição pública via Wikisource; versão 1904 sem a lista do relatório de 1866 e com Bolonha com quatro sociedades). Vídeo verificado via oEmbed (Ay2YkVyShrc, canal oficial Accademia Filarmonica di Bologna): Il compito di Mozart, com ressalva de ser produção atual da instituição herdeira dos Filarmonici citados. Publicado em lote antecipado a pedido do Glauber (nº 27–31), um de cada vez.",
-    "podcast_mp3": "~/workspace/grove-dicionario/podcasts/grove-accademia.mp3",
-    "podcast_duracao_seg": 520
+    "nota": "Verbete curto (página 14) transcrito integralmente de completo.txt (colunas recompostas, OCR corrigido). Vídeo verificado via oEmbed (1N1wS2I9aCU, canal Armida Quartett): finale do Quarteto Op. 132 de Beethoven, a própria obra citada no verbete, com o accelerando/immer geschwinder audível rumo à coda em presto. Publicado em lote antecipado a pedido do Glauber (nº 27–31), um de cada vez.",
+    "podcast_mp3": "~/workspace/grove-dicionario/podcasts/grove-accelerando.mp3",
+    "podcast_duracao_seg": 397
   },
   "proximo_verbete": {
-    "numero": 29,
-    "titulo": "ACCELERANDO"
+    "numero": 30,
+    "titulo": "ACCENT"
   },
   "metodo_audio": "Ogg Opus mono 20 kbps embutido como data URI base64 na página + leitura do roteiro via Web Speech API; MP3 original guardado em ~/workspace/grove-dicionario/podcasts/",
   "formato_pagina": "original em inglês + tradução completa + texto explicativo interativo + podcast (único outro áudio da página); sem exemplos musicais de áudio criados — exceção: nota única/frequência de referência sintetizada (ex.: Lá 440 Hz); vídeo do YouTube: procurar ativamente em todo verbete (obra da própria pessoa ou referência bem relacionada), incorporado na página (embed com miniatura clicável) e verificado; só fica de fora quando realmente não houver nada útil/verificável; favicon sempre; créditos 'Elaborado por prof. Glauber Santiago - DAC/UFSCar'",
