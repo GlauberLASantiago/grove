@@ -7,18 +7,18 @@
   "repositorio": "GlauberLASantiago/grove",
   "repositorio_criado": true,
   "ultimo_verbete": {
-    "numero": 21,
-    "titulo": "ACADÉMIE DE MUSIQUE",
-    "slug": "academie-de-musique",
-    "pagina": "verbetes/academie-de-musique.html",
+    "numero": 22,
+    "titulo": "ACADEMY OF MUSIC, NEW YORK",
+    "slug": "academy-of-music-new-york",
+    "pagina": "verbetes/academy-of-music-new-york.html",
     "data": "2026-12-27",
-    "nota": "Verbete longo (pp. 8–12) reconstruído das colunas intercaladas do OCR; original e tradução resumidos com pontes entre colchetes, conforme source_note. Vídeo de Atys de Lully verificado via oEmbed (yyidh2X-DQM, canal medici.tv), com ressalva de não ser a instituição nem o Palais Garnier. Publicado antecipado em 27/12/2026 a pedido do Glauber (mais 5 verbetes, um de cada vez).",
-    "podcast_mp3": "~/workspace/grove-dicionario/podcasts/grove-academie.mp3",
-    "podcast_duracao_seg": 392
+    "nota": "Transcrição conferida no texto-fonte (p. 12, coluna direita; OCR “New Yobk” corrigido para “New York”). Vídeo verificado via oEmbed do YouTube (8p-JOYcem9Y, canal Rosa Ponselle - Topic): “Casta diva” de Norma, a ópera da inauguração de 1854 segundo o contexto histórico de exploração; o vídeo NÃO mostra o prédio nem a instituição do verbete — ressalva explícita na página. Vídeo histórico direto da casa não foi localizado em fonte confiável (só dramatização gerada por IA sobre a guerra dos camarotes, descartada). Publicado antecipado em 27/12/2026 a pedido do Glauber (mais 5 verbetes, um de cada vez).",
+    "podcast_mp3": "~/workspace/grove-dicionario/podcasts/grove-academy-ny.mp3",
+    "podcast_duracao_seg": 289
   },
   "proximo_verbete": {
-    "numero": 22,
-    "titulo": "ACADEMY OF MUSIC, NEW YORK"
+    "numero": 23,
+    "titulo": "ACADEMY OF VOCAL MUSIC, THE"
   },
   "metodo_audio": "Ogg Opus mono 20 kbps embutido como data URI base64 na página + leitura do roteiro via Web Speech API; MP3 original guardado em ~/workspace/grove-dicionario/podcasts/",
   "formato_pagina": "original em inglês + tradução completa + texto explicativo interativo + podcast (único outro áudio da página); sem exemplos musicais de áudio criados — exceção: nota única/frequência de referência sintetizada (ex.: Lá 440 Hz); vídeo do YouTube: procurar ativamente em todo verbete (obra da própria pessoa ou referência bem relacionada), incorporado na página (embed com miniatura clicável) e verificado; só fica de fora quando realmente não houver nada útil/verificável; favicon sempre; créditos 'Elaborado por prof. Glauber Santiago - DAC/UFSCar'",
