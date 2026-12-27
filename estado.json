@@ -7,18 +7,18 @@
   "repositorio": "GlauberLASantiago/grove",
   "repositorio_criado": true,
   "ultimo_verbete": {
-    "numero": 20,
-    "titulo": "ABYNGDON, Henry",
-    "slug": "abyngdon-henry",
-    "pagina": "verbetes/abyngdon-henry.html",
-    "data": "2026-12-26",
-    "nota": "Transcrição conferida no PDF. Sem vídeo: nenhuma obra conhecida a exemplificar. Publicado antecipado em 26/12/2026 a pedido do Glauber (lote de 15 verbetes, um de cada vez).",
-    "podcast_mp3": "~/workspace/grove-dicionario/podcasts/grove-abyngdon.mp3",
-    "podcast_duracao_seg": 256
+    "numero": 21,
+    "titulo": "ACADÉMIE DE MUSIQUE",
+    "slug": "academie-de-musique",
+    "pagina": "verbetes/academie-de-musique.html",
+    "data": "2026-12-27",
+    "nota": "Verbete longo (pp. 8–12) reconstruído das colunas intercaladas do OCR; original e tradução resumidos com pontes entre colchetes, conforme source_note. Vídeo de Atys de Lully verificado via oEmbed (yyidh2X-DQM, canal medici.tv), com ressalva de não ser a instituição nem o Palais Garnier. Publicado antecipado em 27/12/2026 a pedido do Glauber (mais 5 verbetes, um de cada vez).",
+    "podcast_mp3": "~/workspace/grove-dicionario/podcasts/grove-academie.mp3",
+    "podcast_duracao_seg": 392
   },
   "proximo_verbete": {
-    "numero": 21,
-    "titulo": "ACADÉMIE DE MUSIQUE"
+    "numero": 22,
+    "titulo": "ACADEMY OF MUSIC, NEW YORK"
   },
   "metodo_audio": "Ogg Opus mono 20 kbps embutido como data URI base64 na página + leitura do roteiro via Web Speech API; MP3 original guardado em ~/workspace/grove-dicionario/podcasts/",
   "formato_pagina": "original em inglês + tradução completa + texto explicativo interativo + podcast (único outro áudio da página); sem exemplos musicais de áudio criados — exceção: nota única/frequência de referência sintetizada (ex.: Lá 440 Hz); vídeo do YouTube: procurar ativamente em todo verbete (obra da própria pessoa ou referência bem relacionada), incorporado na página (embed com miniatura clicável) e verificado; só fica de fora quando realmente não houver nada útil/verificável; favicon sempre; créditos 'Elaborado por prof. Glauber Santiago - DAC/UFSCar'",
