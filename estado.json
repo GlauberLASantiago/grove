@@ -7,18 +7,18 @@
   "repositorio": "GlauberLASantiago/grove",
   "repositorio_criado": true,
   "ultimo_verbete": {
-    "numero": 25,
-    "titulo": "ACADEMY, ROYAL, OF MUSIC",
-    "slug": "academy-royal-of-music",
-    "pagina": "verbetes/academy-royal-of-music.html",
+    "numero": 26,
+    "titulo": "A CAPPELLA",
+    "slug": "a-cappella",
+    "pagina": "verbetes/a-cappella.html",
     "data": "2026-12-27",
-    "nota": "Remissão de uma linha conferida em completo.txt (~linha 1367). Vídeo verificado via oEmbed (EwrPfBadoZ8, canal Royal Academy of Music): mostra a instituição atual, sem antecipar o verbete de destino. Publicado antecipado em 27/12/2026 a pedido do Glauber (mais 5 verbetes, um de cada vez).",
-    "podcast_mp3": "~/workspace/grove-dicionario/podcasts/grove-academy-royal.mp3",
-    "podcast_duracao_seg": 290
+    "nota": "Verbete curto de termo, três sentidos, conferido em completo.txt (~linha 1369, colunas misturadas). Vídeo verificado via oEmbed (_JJnyOaqNx8, canal Collegium Vocale Seoul): Palestrina, Sicut cervus, exemplo do primeiro sentido. Publicado na rotina diária de 27/12/2026.",
+    "podcast_mp3": "~/workspace/grove-dicionario/podcasts/grove-a-cappella.mp3",
+    "podcast_duracao_seg": 272
   },
   "proximo_verbete": {
-    "numero": 26,
-    "titulo": "A CAPPELLA"
+    "numero": 27,
+    "titulo": "A CAPRICCIO"
   },
   "metodo_audio": "Ogg Opus mono 20 kbps embutido como data URI base64 na página + leitura do roteiro via Web Speech API; MP3 original guardado em ~/workspace/grove-dicionario/podcasts/",
   "formato_pagina": "original em inglês + tradução completa + texto explicativo interativo + podcast (único outro áudio da página); sem exemplos musicais de áudio criados — exceção: nota única/frequência de referência sintetizada (ex.: Lá 440 Hz); vídeo do YouTube: procurar ativamente em todo verbete (obra da própria pessoa ou referência bem relacionada), incorporado na página (embed com miniatura clicável) e verificado; só fica de fora quando realmente não houver nada útil/verificável; favicon sempre; créditos 'Elaborado por prof. Glauber Santiago - DAC/UFSCar'",
