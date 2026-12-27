@@ -7,18 +7,18 @@
   "repositorio": "GlauberLASantiago/grove",
   "repositorio_criado": true,
   "ultimo_verbete": {
-    "numero": 29,
-    "titulo": "ACCELERANDO",
-    "slug": "accelerando",
-    "pagina": "verbetes/accelerando.html",
+    "numero": 30,
+    "titulo": "ACCENT",
+    "slug": "accent",
+    "pagina": "verbetes/accent.html",
     "data": "2026-12-27",
-    "nota": "Verbete curto (página 14) transcrito integralmente de completo.txt (colunas recompostas, OCR corrigido). Vídeo verificado via oEmbed (1N1wS2I9aCU, canal Armida Quartett): finale do Quarteto Op. 132 de Beethoven, a própria obra citada no verbete, com o accelerando/immer geschwinder audível rumo à coda em presto. Publicado em lote antecipado a pedido do Glauber (nº 27–31), um de cada vez.",
-    "podcast_mp3": "~/workspace/grove-dicionario/podcasts/grove-accelerando.mp3",
-    "podcast_duracao_seg": 397
+    "nota": "Verbete longo (páginas 14–18, 27 exemplos em notação): resumo fiel com trechos-chave transcritos literalmente (OCR corrigido, colunas recompostas), exemplos em notação descritos/identificados e não reproduzidos — decisão registrada na página, como no nº 21. Vídeo verificado via oEmbed (8YXFpAMbdl8, canal ARD Klassik): Sinfonia nº 6 'Patética' de Tchaikovsky com Alan Gilbert/NDR Elbphilharmonie, reprodução começando no 2º movimento (5/4 citado no verbete). Publicado em lote antecipado a pedido do Glauber (nº 27–31), um de cada vez. DIVERGÊNCIA NA FILA: entre ACCENT e ACCIDENTALS há o verbete ACCIACCATURA (p. 18), omitido na lista conferida em 26/12 que previa nº 31 ACCIDENTALS; próximo corrigido para nº 31 ACCIACCATURA (ACCIDENTALS passa a nº 32), para não pular verbete.",
+    "podcast_mp3": "~/workspace/grove-dicionario/podcasts/grove-accent.mp3",
+    "podcast_duracao_seg": 502
   },
   "proximo_verbete": {
-    "numero": 30,
-    "titulo": "ACCENT"
+    "numero": 31,
+    "titulo": "ACCIACCATURA"
   },
   "metodo_audio": "Ogg Opus mono 20 kbps embutido como data URI base64 na página + leitura do roteiro via Web Speech API; MP3 original guardado em ~/workspace/grove-dicionario/podcasts/",
   "formato_pagina": "original em inglês + tradução completa + texto explicativo interativo + podcast (único outro áudio da página); sem exemplos musicais de áudio criados — exceção: nota única/frequência de referência sintetizada (ex.: Lá 440 Hz); vídeo do YouTube: procurar ativamente em todo verbete (obra da própria pessoa ou referência bem relacionada), incorporado na página (embed com miniatura clicável) e verificado; só fica de fora quando realmente não houver nada útil/verificável; favicon sempre; créditos 'Elaborado por prof. Glauber Santiago - DAC/UFSCar'",
