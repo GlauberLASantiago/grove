@@ -7,18 +7,18 @@
   "repositorio": "GlauberLASantiago/grove",
   "repositorio_criado": true,
   "ultimo_verbete": {
-    "numero": 22,
-    "titulo": "ACADEMY OF MUSIC, NEW YORK",
-    "slug": "academy-of-music-new-york",
-    "pagina": "verbetes/academy-of-music-new-york.html",
+    "numero": 23,
+    "titulo": "ACADEMY OF VOCAL MUSIC, THE",
+    "slug": "academy-of-vocal-music",
+    "pagina": "verbetes/academy-of-vocal-music.html",
     "data": "2026-12-27",
-    "nota": "Transcrição conferida no texto-fonte (p. 12, coluna direita; OCR “New Yobk” corrigido para “New York”). Vídeo verificado via oEmbed do YouTube (8p-JOYcem9Y, canal Rosa Ponselle - Topic): “Casta diva” de Norma, a ópera da inauguração de 1854 segundo o contexto histórico de exploração; o vídeo NÃO mostra o prédio nem a instituição do verbete — ressalva explícita na página. Vídeo histórico direto da casa não foi localizado em fonte confiável (só dramatização gerada por IA sobre a guerra dos camarotes, descartada). Publicado antecipado em 27/12/2026 a pedido do Glauber (mais 5 verbetes, um de cada vez).",
-    "podcast_mp3": "~/workspace/grove-dicionario/podcasts/grove-academy-ny.mp3",
-    "podcast_duracao_seg": 289
+    "nota": "Transcrição da coluna direita da p. 12 do OCR, conferida com a ata original (Add. MS 11,732): data 7 jan. 1725/6 e despesas 2s / 10s.6d / 5s / 1s. Vídeo do Stabat Mater de Steffani verificado via oEmbed (2Pf6LNQUcqU, canal Voices of Music). Publicado antecipado em 27/12/2026 a pedido do Glauber (mais 5 verbetes, um de cada vez).",
+    "podcast_mp3": "~/workspace/grove-dicionario/podcasts/grove-academy-vocal.mp3",
+    "podcast_duracao_seg": 275
   },
   "proximo_verbete": {
-    "numero": 23,
-    "titulo": "ACADEMY OF VOCAL MUSIC, THE"
+    "numero": 24,
+    "titulo": "ACADEMY OF ANCIENT MUSIC"
   },
   "metodo_audio": "Ogg Opus mono 20 kbps embutido como data URI base64 na página + leitura do roteiro via Web Speech API; MP3 original guardado em ~/workspace/grove-dicionario/podcasts/",
   "formato_pagina": "original em inglês + tradução completa + texto explicativo interativo + podcast (único outro áudio da página); sem exemplos musicais de áudio criados — exceção: nota única/frequência de referência sintetizada (ex.: Lá 440 Hz); vídeo do YouTube: procurar ativamente em todo verbete (obra da própria pessoa ou referência bem relacionada), incorporado na página (embed com miniatura clicável) e verificado; só fica de fora quando realmente não houver nada útil/verificável; favicon sempre; créditos 'Elaborado por prof. Glauber Santiago - DAC/UFSCar'",
