@@ -7,18 +7,18 @@
   "repositorio": "GlauberLASantiago/grove",
   "repositorio_criado": true,
   "ultimo_verbete": {
-    "numero": 32,
-    "titulo": "ACCIDENTALS",
-    "slug": "accidentals",
-    "pagina": "verbetes/accidentals.html",
-    "data": "2026-12-27",
-    "nota": "Verbete longo (pp. 19–20, assinatura F. T.): original integral (OCR corrigido e conferido nas páginas do PDF), incluindo notas de rodapé, trecho entre colchetes e remissão final 'See also Cis, Dis, Hexachords, and Notation'; tradução completa; exemplos em notação descritos entre colchetes. Vídeo verificado via oEmbed (ihgxQJnuS8I, canal Filipe Baltha): explicação básica de sustenido/bemol/bequadro, com ressalva explícita de que não é a história do verbete. Publicado em lote antecipado a pedido do Glauber (continuação: ACCENT, ACCIACCATURA, ACCIDENTALS), um de cada vez. Nº 31 ACCIACCATURA conferido no Pages: 404 no início da sessão do nº 32, 200 depois (propagação). Fila conferida no livro: nº 33 ACCOMPANIMENT, nº 34 ACCORDION, nº 35 ACHTEL, depois ACIS AND GALATEA.",
-    "podcast_mp3": "~/workspace/grove-dicionario/podcasts/grove-accidentals.mp3",
-    "podcast_duracao_seg": 606
+    "numero": 33,
+    "titulo": "ACCOMPANIMENT",
+    "slug": "accompaniment",
+    "pagina": "verbetes/accompaniment.html",
+    "data": "2026-12-28",
+    "nota": "Verbete muito longo (pp. 20–26, assinatura E. J. H., nota entre colchetes de G. E. P. A.): original e tradução resumidos com fidelidade (trechos-chave transcritos/traduzidos, pontes entre colchetes, exemplos em notação descritos), como no nº 21, decisão registrada na página. Vídeo/áudio verificado via oEmbed (u0CP9Uua-FE, canal Telarc): recitativos do Messias citados no verbete ('There were shepherds'). CORREÇÃO DE FILA conferida no livro em 28/12: entre ACCORDION e ACHTEL existe 'ACH GOTT VOM HIMMEL' (p. 26), omitido na fila anterior; fila corrigida: nº 34 ACCORDION, nº 35 'ACH GOTT VOM HIMMEL', nº 36 ACHTEL, nº 37 ACIS AND GALATEA, depois ACOUSTICS.",
+    "podcast_mp3": "~/workspace/grove-dicionario/podcasts/grove-accompaniment.mp3",
+    "podcast_duracao_seg": 415
   },
   "proximo_verbete": {
-    "numero": 33,
-    "titulo": "ACCOMPANIMENT"
+    "numero": 34,
+    "titulo": "ACCORDION"
   },
   "metodo_audio": "Ogg Opus mono 20 kbps embutido como data URI base64 na página + leitura do roteiro via Web Speech API; MP3 original guardado em ~/workspace/grove-dicionario/podcasts/",
   "formato_pagina": "original em inglês + tradução completa + texto explicativo interativo + podcast (único outro áudio da página); sem exemplos musicais de áudio criados — exceção: nota única/frequência de referência sintetizada (ex.: Lá 440 Hz); vídeo do YouTube: procurar ativamente em todo verbete (obra da própria pessoa ou referência bem relacionada), incorporado na página (embed com miniatura clicável) e verificado; só fica de fora quando realmente não houver nada útil/verificável; favicon sempre; créditos 'Elaborado por prof. Glauber Santiago - DAC/UFSCar'",
@@ -26,5 +26,5 @@
   "regra_exemplos": "Sem exemplos musicais de áudio criados/gerados; exceção: nota única/frequência de referência sintetizada (Lá 440 Hz restaurado no verbete 1); único outro áudio = podcast; vídeo do YouTube: procurar ativamente em todo verbete, sem conservadorismo — obra da própria pessoa ou referência bem relacionada, incorporado (embed) e verificado; só sem vídeo quando nada útil/verificável (Glauber, 25/12/2026, refinamento da madrugada; reforçado em 26/12/2026, quando os 12 verbetes do lote sem vídeo foram revisados e ganharam vídeo).",
   "capa_compartilhamento": "capa.jpg 1200x630 na raiz do repositório; índice e verbetes nº 1–20 com Open Graph/Twitter apontando para ela em 2026-12-26; páginas novas devem incluir os mesmos metadados",
   "tema_noturno": "adicionado em 2026-12-27 ao índice e verbetes nº 1–20; páginas novas devem incluir",
-  "fila_seguinte": "nº 34 ACCORDION, nº 35 ACHTEL, depois ACIS AND GALATEA (conferido no livro em 2026-12-27)"
+  "fila_seguinte": "nº 35 'ACH GOTT VOM HIMMEL', nº 36 ACHTEL, nº 37 ACIS AND GALATEA, depois ACOUSTICS (conferido no livro em 2026-12-28; 'ACH GOTT VOM HIMMEL' estava omitido na fila anterior)"
 }
