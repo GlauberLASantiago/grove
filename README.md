@@ -59,12 +59,13 @@ Elaborado por prof. Glauber Santiago - DAC/UFSCar
 - Exemplos musicais e figuras do livro: todo verbete novo traz os exemplos
   em notação e figuras do próprio dicionário como imagem recortada da página
   do PDF de 1904 (print fiel, sem redesenhar nem recriar a partitura em
-  editor), embutida em base64 na seção "Exemplos do livro (1904)", com
+  editor), embutida em base64 junto ao texto, com
   legenda em português e texto alternativo; só fica sem se o verbete não
   tiver exemplo visual. Páginas faltantes no PDF (pp. 2–3) usam cópia
   pública da mesma edição, com a fonte registrada. Regra do Glauber em
   28/12/2026; retroativo aplicado aos nº 8, 30, 31, 32 e 33.
 
+- Figuras nos dois fluxos: cada figura aparece no lugar exato tanto na tradução (legenda pt-BR) quanto no original em inglês (legenda curta em inglês), reutilizando a mesma imagem embutida via JS (clone da figura da tradução, sem duplicar base64). Glauber, 28/12/2026.
 - Figuras no lugar exato: exemplos musicais/figuras do livro entram NO MEIO do texto do verbete, no ponto correspondente ao livro (parágrafo, exemplo, continua o texto) — nunca agrupados numa seção no fim. Glauber, 28/12/2026.
 
 - Critério de recorte das figuras (Glauber, 28/12/2026; reforçado na
