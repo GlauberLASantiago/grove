@@ -55,3 +55,12 @@ Elaborado por prof. Glauber Santiago - DAC/UFSCar
 - Capa de compartilhamento: `capa.jpg` (1200×630) na raiz; toda página nova leva metadados Open Graph/Twitter apontando para https://glauberlasantiago.github.io/grove/capa.jpg (og:title = título da página, og:description = descrição, og:url = URL da página).
 
 - Tema noturno: botão 🌙/☀️ no cabeçalho de toda página (índice e verbetes), respeita prefers-color-scheme na primeira visita e guarda a escolha em localStorage (grove-tema); páginas novas devem incluir o mesmo CSS/JS de tema.
+
+- Exemplos musicais e figuras do livro: todo verbete novo traz os exemplos
+  em notação e figuras do próprio dicionário como imagem recortada da página
+  do PDF de 1904 (print fiel, sem redesenhar nem recriar a partitura em
+  editor), embutida em base64 na seção "Exemplos do livro (1904)", com
+  legenda em português e texto alternativo; só fica sem se o verbete não
+  tiver exemplo visual. Páginas faltantes no PDF (pp. 2–3) usam cópia
+  pública da mesma edição, com a fonte registrada. Regra do Glauber em
+  28/12/2026; retroativo aplicado aos nº 8, 30, 31, 32 e 33.
