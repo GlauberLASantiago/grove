@@ -64,3 +64,5 @@ Elaborado por prof. Glauber Santiago - DAC/UFSCar
   tiver exemplo visual. Páginas faltantes no PDF (pp. 2–3) usam cópia
   pública da mesma edição, com a fonte registrada. Regra do Glauber em
   28/12/2026; retroativo aplicado aos nº 8, 30, 31, 32 e 33.
+
+- Figuras no lugar exato: exemplos musicais/figuras do livro entram NO MEIO do texto do verbete, no ponto correspondente ao livro (parágrafo, exemplo, continua o texto) — nunca agrupados numa seção no fim. Glauber, 28/12/2026.
