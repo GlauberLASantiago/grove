@@ -67,13 +67,22 @@ Elaborado por prof. Glauber Santiago - DAC/UFSCar
 
 - Figuras no lugar exato: exemplos musicais/figuras do livro entram NO MEIO do texto do verbete, no ponto correspondente ao livro (parágrafo, exemplo, continua o texto) — nunca agrupados numa seção no fim. Glauber, 28/12/2026.
 
-- Critério de recorte das figuras (Glauber, 28/12/2026): recorte justo só
-  na partitura/figura — sem linhas de texto do verbete antes/depois, sem
-  pedaço da coluna vizinha; exemplo inteiro legível, largura completa
-  (esquerda e direita), nenhuma pauta/nota cortada nas bordas, margem
-  pequena e uniforme, alinhado. Quando vários exemplos vão numa figura,
-  recortar cada um separadamente e empilhar, removendo o texto entre eles.
-  Conferir cada recorte visualmente contra a página do livro renderizada
-  em alta resolução antes de incorporar — nunca confiar só em coordenadas.
+- Critério de recorte das figuras (Glauber, 28/12/2026; reforçado na
+  noite de 28/12 após print mostrando pauta cortada): recorte só na
+  partitura/figura — sem linhas de texto do verbete antes/depois, sem
+  pedaço da coluna vizinha — MAS com margem de respiro generosa de papel
+  em branco acima e abaixo de cada sistema (e nas laterais): nenhuma
+  pauta, haste, feixe, ligadura, cifra ou "etc." encostando na borda ou
+  cortado; sistema completo, da primeira à última pauta, exemplo inteiro
+  legível em largura completa (esquerda e direita, claves e barras finais
+  inteiras), alinhado. Preferir respiro de papel a cortar qualquer
+  elemento musical — margem apertada foi o erro. Quando vários exemplos
+  vão numa figura, recortar cada um separadamente com respiro e empilhar
+  com faixa branca entre eles, removendo o texto entre eles. Conferência
+  visual obrigatória e rigorosa: abrir cada recorte final em tamanho
+  grande e comparar com a página do livro em alta resolução, sistema a
+  sistema, antes de incorporar — nunca confiar só em coordenadas.
   Retroativo refeito em 28/12/2026 nas 5 páginas com figuras
-  (ABBREVIATIONS, ACCENT, ACCIACCATURA, ACCIDENTALS, ACCOMPANIMENT).
+  (ABBREVIATIONS 4, ACCENT 8, ACCIACCATURA 1, ACCIDENTALS 2,
+  ACCOMPANIMENT 12) e refeito de novo na noite de 28/12 com margem
+  generosa, após o Glauber apontar corte residual no ACCOMPANIMENT.
