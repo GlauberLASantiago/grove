@@ -66,3 +66,14 @@ Elaborado por prof. Glauber Santiago - DAC/UFSCar
   28/12/2026; retroativo aplicado aos nº 8, 30, 31, 32 e 33.
 
 - Figuras no lugar exato: exemplos musicais/figuras do livro entram NO MEIO do texto do verbete, no ponto correspondente ao livro (parágrafo, exemplo, continua o texto) — nunca agrupados numa seção no fim. Glauber, 28/12/2026.
+
+- Critério de recorte das figuras (Glauber, 28/12/2026): recorte justo só
+  na partitura/figura — sem linhas de texto do verbete antes/depois, sem
+  pedaço da coluna vizinha; exemplo inteiro legível, largura completa
+  (esquerda e direita), nenhuma pauta/nota cortada nas bordas, margem
+  pequena e uniforme, alinhado. Quando vários exemplos vão numa figura,
+  recortar cada um separadamente e empilhar, removendo o texto entre eles.
+  Conferir cada recorte visualmente contra a página do livro renderizada
+  em alta resolução antes de incorporar — nunca confiar só em coordenadas.
+  Retroativo refeito em 28/12/2026 nas 5 páginas com figuras
+  (ABBREVIATIONS, ACCENT, ACCIACCATURA, ACCIDENTALS, ACCOMPANIMENT).
