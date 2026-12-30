@@ -33,5 +33,13 @@
   "regra_figuras_dois_fluxos": "Figuras de partitura/figuras do livro aparecem no lugar exato nos DOIS fluxos: tradução (legenda pt-BR) e original em inglês (legenda curta em inglês), reutilizando a mesma imagem base64 via JS (cloneNode da figura da tradução; sem duplicar peso). Glauber 28/12/2026. Retroativo nas 5 páginas: ABBREVIATIONS 4+4, ACCENT 8+8, ACCIACCATURA 1+1, ACCIDENTALS 2+2, ACCOMPANIMENT 13+13.",
   "quantidade_diaria": 5,
   "regra_publicacao_leva": "Desde 30/12/2026 (Glauber): 5 verbetes por dia. Preparar e conferir cada verbete individualmente, um de cada vez; só com os 5 prontos e conferidos localmente, atualizar índice/estado/navegação uma única vez e subir TODAS as alterações num ÚNICO push ao GitHub (nada de um push por verbete). Se o push único estourar o limite de tamanho (413), reduzir o peso (compressão de áudio/imagens) e tentar de novo num envio só; só dividir em lotes se tecnicamente impossível, registrando o motivo. Leva de 30/12/2026: nº 36 'ACH GOTT VOM HIMMEL', nº 37 ACHTEL, nº 38 ACIS AND GALATEA, nº 39 ACOUSTICS, nº 40 ACT (fila conferida no livro).",
-  "pages_build": "Leva nº 36-40 no repositório desde 2026-12-30 (commit 9946154); Pages não servia o commit novo — adicionado .nojekyll (81fab83) e este registro para disparar novo build em 2026-12-30."
+  "pages_build": "Leva nº 36-40 no repositório desde 2026-12-30 (commit 9946154); Pages não servia o commit novo — adicionado .nojekyll (81fab83) e este registro para disparar novo build em 2026-12-30.",
+  "regra_credito_videos": "Regra do Glauber (2026-12-30): nos vídeos do Dicionário Grove e nas descrições de publicação (Facebook/YouTube), o crédito é 'Elaborado sob orientação do professor Glauber Santiago - DAC/UFSCar', em vez de 'Elaborado pelo professor Glauber Santiago'. As páginas do site mantêm o crédito padrão atual ('Elaborado por prof. Glauber Santiago - DAC/UFSCar'), salvo ele pedir o contrário.",
+  "descricao_site": "Constantemente atualizado, com pelo menos um verbete por dia — ritmo variável, aberto para dias com mais verbetes; a página inicial não promete quantidade rígida por dia. Glauber, 2026-12-30.",
+  "playlist_youtube": {
+    "nome": "Dicionário Grove de Música",
+    "url": "https://www.youtube.com/playlist?list=PLfE3VuCXNOss",
+    "nota": "Link na página inicial (topo e seção 'Como funciona'); os verbetes também viram vídeo."
+  },
+  "regra_videos": "Os verbetes também viram vídeo. Crédito nos vídeos e nas descrições de publicação (Facebook/YouTube): 'Elaborado sob orientação do professor Glauber Santiago - DAC/UFSCar'. Vídeo zero de apresentação do projeto. Rotina horária de vídeos a partir do verbete nº 1, no máximo 15 vídeos por dia no YouTube. ACT (nº 40) já postado no Facebook e no YouTube (2026-12-30). Playlist 'Dicionário Grove de Música': https://www.youtube.com/playlist?list=PLfE3VuCXNOss (Glauber, 2026-12-30)."
 }

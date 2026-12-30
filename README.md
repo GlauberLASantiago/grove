@@ -1,8 +1,11 @@
 # Dicionário Grove — verbete a verbete
 
-Site que publica, cinco por dia e na ordem do dicionário, os verbetes do
+Site constantemente atualizado, com pelo menos um verbete por dia — ritmo
+variável, aberto para dias com mais verbetes, sem promessa rígida de
+quantidade diária —, publicando na ordem do dicionário os verbetes do
 *Grove's Dictionary of Music and Musicians* (vol. I, A–E, Macmillan, 1904,
 domínio público), a partir do PDF fornecido pelo prof. Glauber Santiago.
+(Descrição pública ajustada em 30/12/2026, a pedido do Glauber.)
 
 Cada verbete tem página própria em `verbetes/<slug>.html` com:
 
@@ -23,6 +26,21 @@ O `index.html` lista os verbetes publicados, com busca simples.
 O `estado.json` registra o último verbete publicado e o próximo da fila,
 para a rotina diária continuar sem repetir nem pular verbetes
 (inclusive remissões curtas, que contam como um dos verbetes do dia).
+
+## Vídeos e playlist
+
+Os verbetes também viram vídeo. Playlist do YouTube **“Dicionário Grove de
+Música”**: https://www.youtube.com/playlist?list=PLfE3VuCXNOss (link também
+na página inicial do site, no topo e na seção “Como funciona”).
+
+Regra de vídeos (Glauber, 30/12/2026):
+
+- crédito nos vídeos e nas descrições de publicação: “Elaborado sob
+  orientação do professor Glauber Santiago - DAC/UFSCar”;
+- vídeo zero de apresentação do projeto;
+- rotina horária de vídeos a partir do verbete nº 1, no máximo 15 vídeos
+  por dia no YouTube;
+- ACT (nº 40) já postado no Facebook e no YouTube.
 
 ## Áudio do podcast
 
