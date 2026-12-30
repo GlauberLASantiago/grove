@@ -1,6 +1,6 @@
 # Dicionário Grove — verbete a verbete
 
-Site que publica, um por dia e na ordem do dicionário, os verbetes do
+Site que publica, cinco por dia e na ordem do dicionário, os verbetes do
 *Grove's Dictionary of Music and Musicians* (vol. I, A–E, Macmillan, 1904,
 domínio público), a partir do PDF fornecido pelo prof. Glauber Santiago.
 
@@ -22,7 +22,7 @@ Cada verbete tem página própria em `verbetes/<slug>.html` com:
 O `index.html` lista os verbetes publicados, com busca simples.
 O `estado.json` registra o último verbete publicado e o próximo da fila,
 para a rotina diária continuar sem repetir nem pular verbetes
-(inclusive remissões curtas, que contam como o verbete do dia).
+(inclusive remissões curtas, que contam como um dos verbetes do dia).
 
 ## Áudio do podcast
 
@@ -45,10 +45,17 @@ repositório, na pasta do projeto.
 
 ## Rotina diária
 
-Uma tarefa agendada diária (manhã, America/Sao_Paulo) lê o `estado.json`,
-produz o próximo verbete no mesmo formato, atualiza `index.html` e
-`estado.json` e publica no GitHub, sem pedir aprovação a cada dia —
-conforme pedido do Glauber em 24/12/2026.
+Uma tarefa agendada diária (manhã, America/Sao_Paulo) lê o `estado.json`
+e produz os próximos **cinco** verbetes no mesmo formato, sem pedir
+aprovação a cada dia — conforme pedido do Glauber em 24/12/2026, com a
+quantidade diária alterada de 1 para 5 em 30/12/2026. Cada verbete é
+preparado e conferido individualmente, um de cada vez; só com os cinco
+prontos e conferidos localmente a rotina atualiza `index.html`,
+`estado.json` e a navegação uma única vez e sobe **todas** as alterações
+num **único envio** ao GitHub (nada de um push por verbete). Se o envio
+único estourar o limite de tamanho, o peso é reduzido (compressão de
+áudio/imagens) e tenta-se de novo num envio só; lotes só se for
+tecnicamente impossível, com o motivo registrado.
 
 Elaborado por prof. Glauber Santiago - DAC/UFSCar
 
