@@ -7,16 +7,16 @@
  "repositorio": "GlauberLASantiago/grove",
  "repositorio_criado": true,
  "ultimo_verbete": {
-  "numero": 45,
-  "titulo": "ADAGIO",
-  "slug": "adagio",
-  "pagina": "verbetes/adagio.html",
-  "data": "2026-12-31",
-  "nota": "Leva de 5 verbetes de 31/12/2026 (nº 41-45), preparada individualmente e publicada em envio único: nº 41 ACT-TUNE, 42 ACTION, 43 ACUTENESS (figura das duas notas, p. 38, nos dois fluxos), 44 ADAGIETTO, 45 ADAGIO. Fila conferida no livro (pp. 37-38); próximo ADAM, Adolphe Charles (p. 38). Podcasts de 3min30 a 4min16, áudio embutido Opus 12 kbps mono; vídeos verificados via oEmbed."
+  "numero": 50,
+  "titulo": "ADAMBERGER, Valentin",
+  "slug": "adamberger-valentin",
+  "pagina": "verbetes/adamberger-valentin.html",
+  "data": "2027-01-01",
+  "nota": "Leva de 5 verbetes de 01/01/2027 (nº 46-50), preparada individualmente e publicada em envio único: nº 46 ADAM, Adolphe Charles, 47 ADAM, Louis, 48 ADAM DE LA HALE (remissão), 49 ADAM DE FULDA (remissão), 50 ADAMBERGER, Valentin. Fila conferida no livro (pp. 38-40); nenhum exemplo visual nesta leva; próximo ADAMI DA BOLSENA, Andrea (p. 40). Podcasts de 3min04 a 5min22, áudio embutido Opus 12 kbps mono; vídeos verificados via oEmbed."
  },
  "proximo_verbete": {
-  "numero": 46,
-  "titulo": "ADAM, Adolphe Charles"
+  "numero": 51,
+  "titulo": "ADAMI DA BOLSENA, Andrea"
  },
  "metodo_audio": "Ogg Opus mono 20 kbps embutido como data URI base64 na página + leitura do roteiro via Web Speech API; MP3 original guardado em ~/workspace/grove-dicionario/podcasts/",
  "formato_pagina": "original em inglês + tradução completa + texto explicativo interativo + podcast (único outro áudio da página); sem exemplos musicais de áudio criados — exceção: nota única/frequência de referência sintetizada (ex.: Lá 440 Hz); vídeo do YouTube: procurar ativamente em todo verbete (obra da própria pessoa ou referência bem relacionada), incorporado na página (embed com miniatura clicável) e verificado; só fica de fora quando realmente não houver nada útil/verificável; favicon sempre; créditos 'Elaborado por prof. Glauber Santiago - DAC/UFSCar'",
@@ -24,7 +24,7 @@
  "regra_exemplos": "Sem exemplos musicais de áudio criados/gerados; exceção: nota única/frequência de referência sintetizada (Lá 440 Hz restaurado no verbete 1); único outro áudio = podcast; vídeo do YouTube: procurar ativamente em todo verbete, sem conservadorismo — obra da própria pessoa ou referência bem relacionada, incorporado (embed) e verificado; só sem vídeo quando nada útil/verificável (Glauber, 25/12/2026, refinamento da madrugada; reforçado em 26/12/2026, quando os 12 verbetes do lote sem vídeo foram revisados e ganharam vídeo).",
  "capa_compartilhamento": "capa.jpg 1200x630 na raiz do repositório; índice e verbetes nº 1–20 com Open Graph/Twitter apontando para ela em 2026-12-26; páginas novas devem incluir os mesmos metadados",
  "tema_noturno": "adicionado em 2026-12-27 ao índice e verbetes nº 1–20; páginas novas devem incluir",
- "fila_seguinte": "nº 46 ADAM, Adolphe Charles e seguintes, na ordem do livro; conferir a fila no livro a cada leva",
+ "fila_seguinte": "nº 51 ADAMI DA BOLSENA, Andrea e seguintes, na ordem do livro; conferir a fila no livro a cada leva",
  "regra_exemplos_livro": "Todo verbete traz os exemplos musicais/figuras do livro como recorte fiel da página do PDF de 1904 (sem redesenhar/recriar partitura), base64 na seção \"Exemplos do livro (1904)\", com legenda pt-BR; só sem se não houver exemplo visual. Pp. 2–3 faltantes: cópia pública da mesma edição (archive.org grovesdictionary0001jafu), fonte registrada. Glauber 28/12/2026. Retroativo: nº 8 ABBREVIATIONS (4 figuras, ex. 1–12), nº 30 ACCENT (8 figuras, ex. 1–27), nº 31 ACCIACCATURA (1 figura, ex. 1–3), nº 32 ACCIDENTALS (2 figuras), nº 33 ACCOMPANIMENT (13 figuras). Auditoria visual das pp. 1–26: demais verbetes nº 1–33 sem exemplo em notação/figura. ACHADO: existe ABBELLIMENTI (p. 2, remissão) entre ABBÉ e ABBEY, omitido da fila publicada — decisão do Glauber pendente.",
  "abbellimenti_retroativo": "ABBELLIMENTI (p. 2, remissão) incluído retroativamente em 2026-12-28 por decisão do Glauber, como nº 7, com renumeração dos antigos nº 7–33 para nº 8–34 (slugs/URLs inalterados). Texto conferido na cópia pública da mesma edição (archive.org grovesdictionary0001jafu), pois pp. 2–3 faltam no PDF dele. Podcast grove-abbellimenti.mp3, 351s. Vídeo h6hD8YtO5HI (The Marian Consort), conferido via oEmbed, com ressalva. Sem exemplo visual no livro.",
  "regra_figuras_lugar_exato": "Figuras/exemplos do livro no lugar exato do texto do verbete, nunca agrupados em seção no fim (Glauber, 2026-12-28). Aplicado retroativamente em 2026-12-28 às 5 páginas com figuras (ABBREVIATIONS, ACCENT, ACCIACCATURA, ACCIDENTALS, ACCOMPANIMENT), inseridas no fluxo da tradução.",
