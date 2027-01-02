@@ -112,3 +112,16 @@ Elaborado por prof. Glauber Santiago - DAC/UFSCar
   (ABBREVIATIONS 4, ACCENT 8, ACCIACCATURA 1, ACCIDENTALS 2,
   ACCOMPANIMENT 12) e refeito de novo na noite de 28/12 com margem
   generosa, após o Glauber apontar corte residual no ACCOMPANIMENT.
+
+## Título com tradução entre parênteses
+
+Regra do Glauber (2027-01-02): quando o verbete é um termo em inglês (ou
+outra língua) que tem equivalente em português, o título ganha a tradução
+em português entre parênteses — por exemplo, "ADDITIONAL ACCOMPANIMENTS
+(acompanhamentos adicionais)" e "A CAPPELLA (à capela)". Só nesses casos:
+nome de pessoa, obra ou instituição sem equivalente não ganha parênteses.
+Vale para o título da página, os metadados de compartilhamento, a lista
+do índice e a navegação anterior/próximo; os endereços (slugs) não mudam.
+Aplicado retroativamente aos verbetes nº 1–55 em 2027-01-02 (21 verbetes
+ganharam a tradução no título; lista em `estado.json`,
+`regra_titulo_traducao`). Os vídeos já publicados não são alterados.
